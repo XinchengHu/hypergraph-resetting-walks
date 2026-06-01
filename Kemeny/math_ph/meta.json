@@ -1,0 +1,15 @@
+{
+  "dataset": "math-ph",
+  "hypergraph_file": "../../math_ph/math_ph_hypergraph.json",
+  "num_nodes": 3413,
+  "num_hyperedges": 1516,
+  "gamma_min": 0.02,
+  "gamma_max": 0.95,
+  "num_gamma": 40,
+  "nsamples": 25,
+  "cg_rtol": 1e-05,
+  "cg_maxiter": 800,
+  "seed": 0,
+  "timestamp": 1769492822.6547072,
+  "total_computation_time_sec": 0.4612429141998291
+}

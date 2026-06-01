@@ -1,0 +1,15 @@
+{
+  "dataset": "cs.RO",
+  "hypergraph_file": "../../cs_ro/cs_ro_hypergraph.json",
+  "num_nodes": 18997,
+  "num_hyperedges": 9420,
+  "gamma_min": 0.02,
+  "gamma_max": 0.95,
+  "num_gamma": 40,
+  "nsamples": 25,
+  "cg_rtol": 1e-05,
+  "cg_maxiter": 800,
+  "seed": 0,
+  "timestamp": 1769438237.852365,
+  "total_computation_time_sec": 6.752785682678223
+}

@@ -1,0 +1,15 @@
+{
+  "dataset": "hep-th",
+  "method": "Hutch++",
+  "hypergraph_file": "../../hep_th/hep_th_hypergraph.json",
+  "num_nodes": 7810,
+  "gamma_min": 0.02,
+  "gamma_max": 0.95,
+  "num_gamma": 40,
+  "nsamples": 12,
+  "cg_rtol": 1e-05,
+  "cg_maxiter": 800,
+  "seed": 0,
+  "timestamp": 1769492689.8775406,
+  "total_computation_time_sec": 1.7542288303375244
+}

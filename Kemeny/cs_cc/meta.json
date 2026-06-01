@@ -1,0 +1,15 @@
+{
+  "dataset": "cs.CC",
+  "hypergraph_file": "../../cs_cc/cs_cc_hypergraph.json",
+  "num_nodes": 9254,
+  "num_hyperedges": 5766,
+  "gamma_min": 0.02,
+  "gamma_max": 0.95,
+  "num_gamma": 40,
+  "nsamples": 25,
+  "cg_rtol": 1e-05,
+  "cg_maxiter": 800,
+  "seed": 0,
+  "timestamp": 1769437257.1693451,
+  "total_computation_time_sec": 3.5128934383392334
+}

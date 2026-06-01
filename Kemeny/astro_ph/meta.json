@@ -1,0 +1,14 @@
+{
+  "dataset": "astro-ph",
+  "hypergraph_file": "../../astro_ph/astro_ph_hypergraph.json",
+  "num_nodes": 21977,
+  "num_hyperedges": 6645,
+  "gamma_min": 0.02,
+  "gamma_max": 0.95,
+  "num_gamma": 40,
+  "nsamples": 25,
+  "cg_rtol": 0.0001,
+  "cg_maxiter": 2000,
+  "seed": 0,
+  "timestamp": 1769493968.4789507
+}

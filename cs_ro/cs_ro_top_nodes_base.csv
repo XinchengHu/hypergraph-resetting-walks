@@ -1,0 +1,1880 @@
+id,name,h_index,score_base
+1736651,S. Levine,165,638.0
+1720483,R. Siegwart,128,537.0
+1747337,D. Chablat,35,405.0
+1689992,P. Abbeel,161,356.0
+144147879,Juan I. Nieto,61,314.0
+1702137,S. Savarese,112,247.0
+145197953,D. Fox,131,235.0
+1699159,Dinesh Manocha,102,235.0
+1699019,Sven Behnke,57,235.0
+2106871731,Wolfram Burgard,127,199.0
+144344283,Ken Goldberg,89,192.0
+145408961,P. Wenger,34,189.0
+1752197,S. Srinivasa,76,187.0
+1696085,M. Pavone,68,177.0
+37956314,Vijay R. Kumar,116,177.0
+46881670,Chelsea Finn,92,173.0
+1745219,S. Schaal,95,168.0
+1714296,Peter Corke,79,160.0
+2075371,D. Scaramuzza,113,159.0
+40548044,J. Leitner,25,149.0
+1717512,Weiwei Wan,27,145.0
+2586813,César Cadena,36,145.0
+1809144,Michael Milford,50,145.0
+1719842,K. Harada,47,141.0
+143603756,L. Sentis,28,140.0
+145950884,I. Reid,92,139.0
+1680165,M. Tomizuka,90,137.0
+1692768,F. Nori,42,133.0
+152532021,Alberto Rodriguez,48,133.0
+2801204,N. Heess,72,131.0
+1731490,D. Kragic,70,130.0
+2202742,D. Pucci,25,128.0
+145211574,K. Krishna,31,127.0
+1775407,Jeannette Bohg,49,126.0
+144897139,Diego Rodriguez,13,125.0
+27688401,D. Pavlichenko,14,123.0
+49354160,Ming Liu,49,122.0
+1732493,G. Sukhatme,93,121.0
+1771913,Niko Sünderhauf,41,121.0
+145360182,A. Pashkevich,27,120.0
+39754718,Max Schwarz,24,120.0
+34401562,A. Markham,54,120.0
+2745001,A. Dragan,60,117.0
+1713935,J. How,92,117.0
+1739036,Kostas E. Bekris,48,117.0
+143633801,Angela P. Schoellig,42,114.0
+2355154,Christopher F. Lehnert,17,114.0
+6386345,A. Ames,64,113.0
+2117748,Yuke Zhu,55,111.0
+1867220,Inkyu Sa,29,110.0
+143938045,Jia Pan,40,107.0
+47734311,Marija Popovic,18,107.0
+1693894,C. Tomlin,82,106.0
+48004138,Li Fei-Fei,141,106.0
+51204760,L. Righetti,45,105.0
+2750574,T. Murphey,32,105.0
+1873736,Animesh Garg,58,104.0
+3288815,Byron Boots,47,104.0
+145386932,Ram Vasudevan,33,104.0
+145197867,Jan Peters,84,103.0
+2366050,M. Neunert,28,103.0
+3641238,A. Trigoni,48,102.0
+2056298986,Christian Lenz,15,102.0
+2275756,Mykel J. Kochenderfer,58,101.0
+3469182,Adam W. Tow,7,101.0
+143769418,S. Caro,38,100.0
+32634992,S. Scherer,54,100.0
+48920375,Trung T. Pham,19,97.0
+2601522,S. Yogamani,40,97.0
+1745158,D. Caldwell,83,97.0
+13693897,Nathan D. Ratliff,33,96.0
+3137672,Martin A. Riedmiller,55,96.0
+1805218,C. Semini,41,95.0
+145097486,A. Gawel,20,95.0
+1770066,P. Jensfelt,54,94.0
+1725638,A. Klimchik,25,93.0
+1726095131,A. Gupta,95,91.0
+1779671,Dorsa Sadigh,62,91.0
+143751119,Jitendra Malik,139,91.0
+35159852,R. Calandra,39,91.0
+145944286,D. Rus,129,90.0
+1741293,J. Buchli,57,90.0
+5738033,R. Xiong,29,89.0
+2109446216,Vikash Kumar,38,88.0
+2315504,R. Hadsell,50,86.0
+1710879,L. Carlone,56,86.0
+14349870,Marco Hutter,76,86.0
+2563432,Wojciech Zaremba,31,85.0
+3225993,S. Shen,58,85.0
+152599370,M. Egerstedt,66,85.0
+1739176520,Jie Tan,36,84.0
+1777799,Emilio Frazzoli,77,84.0
+49189081,V. Vilches,15,84.0
+144826759,S. Ramamoorthy,26,83.0
+1713767,A. Okamura,74,82.0
+1751586,Kostas Daniilidis,77,82.0
+2069568,C. Dondrup,16,82.0
+152357918,D. Morrison,9,82.0
+1977464,Chris Paxton,32,81.0
+145520045,Aleksandra Faust,31,80.0
+1793716,T. Duckett,49,80.0
+31589308,C. J. Taylor,50,79.0
+2206490,Marcin Andrychowicz,24,79.0
+48100390,Renaud Dubé,20,78.0
+1709512,L. Kaelbling,76,78.0
+2255650,Silvio Traversaro,21,78.0
+1944801,Karol Hausman,46,77.0
+39937174,R. Khanna,13,77.0
+3340170,Shuran Song,56,76.0
+2799799,A. Abdolmaleki,28,76.0
+2100931,Philipp Allgeuer,14,76.0
+1403237115,N. Kelly-Boxall,4,76.0
+2129458064,Abhishek Gupta,57,76.0
+34761498,Anton Milan,26,76.0
+145091243,M. McTaggart,4,76.0
+2487768,Sanjiban Choudhury,25,76.0
+1698471,G. Metta,63,76.0
+1681995,Ashutosh Saxena,55,76.0
+2066153554,Thomas Lampe,21,74.0
+1711765,F. Bennis,22,74.0
+37050918,J. Thangavelautham,20,74.0
+35012312,M. Schreiber,20,74.0
+3145951,M. Ciocarlie,33,74.0
+145231047,V. Koltun,113,73.0
+2060551,Jost Tobias Springenberg,43,73.0
+1834086,I. Posner,43,73.0
+2581572,Mina Kamel,26,73.0
+2113526509,Jonas Schneider,11,72.0
+1730719,C. Belta,60,72.0
+2593022,Yilong Zhu,13,72.0
+20474099,Brijen Thananjeyan,22,72.0
+1900872,Michele Focchi,29,72.0
+2390456,Pratap Tokekar,30,72.0
+145887349,N. Tsagarakis,60,72.0
+144574968,Guang-Zhong Yang,83,72.0
+144214578,P. Newman,67,71.0
+2718563,Aniket Bera,30,71.0
+143648309,L. Natale,45,71.0
+144452053,Rui Fan,31,71.0
+8564504,J. Grizzle,70,70.0
+1684594,K. Dietmayer,58,70.0
+1389944402,M. Johnson-Roberson,38,70.0
+2717428,Ville Kyrki,38,70.0
+1691052,Ioannis M. Rekleitis,39,70.0
+49512734,Roland Hafner,21,69.0
+9947757,Haoyang Ye,14,69.0
+51352814,L. Guibas,75,69.0
+47306383,T. Rowntree,4,69.0
+50365495,Nikolay A. Atanasov,31,69.0
+40796390,A. Razjigaev,8,69.0
+48470616,Dzmitry Tsetserukou,24,69.0
+144575699,S. Vijayakumar,50,69.0
+40333701,Zheyu Zhuang,7,68.0
+1753210,Trevor Darrell,155,68.0
+1382655067,Roberto Martín-Martín,27,68.0
+34978531,E. Menegatti,36,67.0
+3117588,A. Balakrishna,23,67.0
+144409224,Jonathan Kelly,26,67.0
+25127472,G. Rallos,3,66.0
+1782727404,J. Erskine,4,66.0
+2145137773,D. Lee,3,66.0
+25132612,T. Hunn,3,66.0
+1722062,C. Stachniss,80,66.0
+145991979,A. Gurman,5,66.0
+25079230,R. Grinover,3,66.0
+2109481,Yuval Tassa,38,66.0
+1726802,Russ Tedrake,75,66.0
+1403237110,S. Wade-McCue,3,66.0
+147163487,R. Smith,3,66.0
+2118461398,Yue Wang,29,66.0
+3276397,J. Troccaz,40,66.0
+144143750,D. Nardi,52,65.0
+1688492,J. Wyatt,31,65.0
+144234353,T. K. S. Kumar,27,65.0
+32356580,Tobias Klamt,9,65.0
+143770945,George Pappas,103,65.0
+4677411,C. Kemp,50,65.0
+1843342,J. Fisac,31,65.0
+1742183,M. Matarić,94,64.0
+1742948,H. Choset,72,64.0
+143612763,S. Karaman,59,64.0
+34026610,Lerrel Pinto,41,64.0
+40555175,Gabriele Nava,12,63.0
+1939638,A. Frisoli,45,63.0
+2499035,Daniel Seita,22,63.0
+1763295,J. Tenenbaum,136,63.0
+144753437,S. Chernova,41,63.0
+1684883,R. Taylor,70,63.0
+41021844,Lander Usategui San Juan,11,63.0
+1756566,J. Bagnell,63,62.0
+1803115,B. Upcroft,37,62.0
+2238841,Stan Birchfield,51,62.0
+2785141,Hafez Farazi,11,62.0
+1766423,Rosa H. M. Chan,28,62.0
+2053281339,Robert J. Griffin,16,62.0
+145793888,D. Halperin,42,62.0
+144267500,Wei Zhan,41,61.0
+1742533,M. Vincze,44,61.0
+2189118,Ashish Kapoor,57,61.0
+35860894,Michael C. Yip,38,61.0
+1898980,M. Solazzi,27,60.0
+2508321,K. Lohan,19,60.0
+46920727,Julian Ibarz,21,60.0
+120393937,Ali-akbar Agha-mohammadi,35,60.0
+153145615,Franziska Meier,26,60.0
+9102133,Hang Ma,29,60.0
+2864731,Stefan Leutenegger,40,60.0
+37727351,Carlo Tiseo,12,60.0
+2371541,Carlos Mastalli,18,59.0
+1388700951,Tomas Lozano-Perez,67,59.0
+3102919,Manh Duong Phung,16,59.0
+2282970129,C. Liu,40,59.0
+1764200,David Droeschel,29,59.0
+145549279,Francesco Romano,17,59.0
+2127178,Kiril Solovey,18,59.0
+3006204,Mathias Bürki,13,59.0
+47983192,Michael Laskey,22,59.0
+8134198,M. Khadiv,18,59.0
+144848112,P. Stone,93,58.0
+2052135690,A. Davison,77,58.0
+48421415,L. Muratore,16,58.0
+93223375,Maria Bauzá,18,58.0
+2583867,Farbod Farshidian,34,58.0
+143873832,A. Knoll,55,58.0
+1789756,B. Leibe,77,57.0
+2913681,Stefanie Tellex,45,57.0
+3012475,Roozbeh Mottaghi,44,57.0
+11614724,Chris Xiaoxuan Lu,29,57.0
+39593364,Bob McGrew,13,57.0
+2930640,Peter Welinder,16,57.0
+1721484,R. Eustice,57,57.0
+1736513,Stefan Wermter,46,57.0
+40795555,Huaiyang Huang,14,57.0
+2068265,Danfei Xu,33,57.0
+38591293,Andy Zeng,33,57.0
+3464981,Grzegorz Ficht,9,56.0
+2886493,N. Correll,35,56.0
+3199888,U. Topcu,52,56.0
+1678633,Gregory Hager,79,56.0
+1729262,Mrinal Kalakrishnan,34,56.0
+49451147,Fan Wang,8,56.0
+3407285,Matthias Plappert,13,56.0
+143604311,Sören Schwertfeger,22,56.0
+1505793452,Alexander Herzog,22,56.0
+1733702,Matthew R. Walter,38,56.0
+2069988265,Hao Tian,7,56.0
+3248522,J. Folkesson,26,56.0
+66443522,Ganesh Sistu,16,56.0
+1751063,Evangelos A. Theodorou,47,56.0
+2295141,M. Savva,44,56.0
+3045089,Jiajun Wu,76,56.0
+40029556,Amir Zamir,36,56.0
+2065760,Lionel Ott,23,56.0
+48240322,Changhao Chen,18,56.0
+1747765,T. Krajník,39,56.0
+2212798,Alberto Quattrini Li,23,55.0
+31148862,Éric Pairet,16,54.0
+1807080,T. Funkhouser,89,54.0
+2109868104,Liang Ma,21,54.0
+1725137,K. Eder,25,54.0
+118196163,Uwe Süss,2,54.0
+3179069,M. Schwager,55,54.0
+1777827,J. Roßmann,27,54.0
+2841331,Alexey Dosovitskiy,54,54.0
+151490077,M. Gustmann,4,54.0
+2307424,D. Leonardis,24,54.0
+20815291,Arturo Laurenzi,18,54.0
+3251969,Navvab Kashiri,18,54.0
+144578435,Mark Pfeiffer,9,54.0
+1403774162,E. Gil-Uriarte,9,54.0
+3455964,Małgorzata Kameduła,8,54.0
+3395276,Massimiliano Gabardi,12,54.0
+7242537,T. Cichon,9,54.0
+1868543,Sikang Liu,15,54.0
+50541458,Lorenzo Baccelliere,9,54.0
+26944262,Jianhao Jiao,17,53.0
+2779421,S. Bertrand,21,53.0
+34653454,Ankur Handa,31,53.0
+2100612,R. Srivastava,16,53.0
+144751617,J. Burdick,80,53.0
+1879368,Bruno Bodin,16,53.0
+1968210,Tom Erez,26,53.0
+144018368,Jingjin Yu,27,53.0
+67311962,Pranav Shyam,18,53.0
+1899477,K. Mohta,20,53.0
+2146303,Wojciech Jaśkowski,19,53.0
+87222581,T. Barfoot,47,52.0
+12159303,Serkan Cabi,18,52.0
+3216789,M. Hoffmann,25,52.0
+143823065,F. Sun,66,52.0
+50985142,Laura Alzola Kirschgens,6,52.0
+2396932,K. Glette,25,52.0
+31482256,P. Esteban,13,52.0
+1737568,Nando de Freitas,78,52.0
+145358192,E. Adelson,86,52.0
+2672126,B. Furet,26,52.0
+2885347,J. Pratt,37,52.0
+143955842,Ruihan Yang,16,52.0
+2193888,P. Allen,62,52.0
+1780951,Debadeepta Dey,27,52.0
+2422559,R. Urtasun,115,52.0
+35431760,A. Shpilman,10,52.0
+68974960,Zach Dwiel,4,51.0
+1938048,H. Tamukoh,11,51.0
+40602067,I. Ugarte,8,51.0
+145314818,Sven Koenig,66,51.0
+1687582,M. Mistry,30,51.0
+70019186,J. Tørresen,37,51.0
+1403907603,S. Levy-Tzedek,22,51.0
+1746610,Dhruv Batra,84,51.0
+1812527,Yier Wu,10,51.0
+39132551,A. Tanwani,22,50.0
+144446984,Alberto Pretto,21,50.0
+2117966548,Ziyun Wang,33,50.0
+1707031,Shoudong Huang,41,50.0
+1722677,T. Asfour,58,50.0
+2083578921,F. Guillaume,9,50.0
+3216610,Akansel Cosgun,23,50.0
+2591187,I. Iordachita,45,50.0
+3422774,Ashvin Nair,18,50.0
+24178944,S. Mohanty,21,49.0
+2066404950,Mattias Ljungström,1,49.0
+3053770,N. E. Toklu,10,49.0
+47830182,Aditya Bhatt,4,49.0
+1403012806,O. R. Lykkebø,8,49.0
+32158422,Lance Rane,4,49.0
+2071700556,Garrett Andersen,1,49.0
+48458541,Zhibin Li,27,49.0
+41019438,Anton Pechenko,2,49.0
+2052880384,Joshua Tobin,8,49.0
+145374794,Sergey Kolesnikov,11,49.0
+7597771,Rongzhong Lian,9,49.0
+145989981,Aleksandra Malysheva,5,49.0
+1434552251,Oleg Svidchenko,4,49.0
+2078113,Jun Huang,24,49.0
+2118452539,Zhen Wang,12,49.0
+14093621,Hongsheng Zeng,4,49.0
+2109906410,Xu Hu,4,49.0
+2110750480,Zehong Hu,2,49.0
+2115370463,Bo Zhou,5,49.0
+2642333,Minghui Qiu,34,49.0
+2066323703,Sean F. Carroll,5,49.0
+2065375752,I. Sosin,2,49.0
+34717147,J. Hicks,36,49.0
+2551715,L. Kidzinski,17,49.0
+145350172,A. D. Souza,20,49.0
+3391932,Carmichael F. Ong,10,49.0
+2380005,D. Kudenko,34,49.0
+2391614323,Oleksii Hrinchuk,7,49.0
+39553459,J. Watson,15,49.0
+2108651316,Wenxin Li,2,49.0
+51150784,Yunsheng Tian,11,49.0
+2072676908,Peng Peng,6,49.0
+3650299,Zeyang Yu,9,49.0
+1742208,M. Pollefeys,123,49.0
+12558026,Pingchuan Ma,28,49.0
+3440874,Shauharda Khadka,9,49.0
+2280066330,Penghui Qi,8,49.0
+2413238,Somdeb Majumdar,9,49.0
+3097158,Yinyin Liu,20,49.0
+143947252,E. Tumer,10,49.0
+143939898,Nick Hawes,31,49.0
+2056381578,Quan Yuan,5,49.0
+3302800,S. Delp,108,49.0
+2145911085,Zhengfei Wang,2,49.0
+3046313,M. Salathé,45,49.0
+2153515813,Lujia Wang,24,48.0
+1798236,S. Kernbach,22,48.0
+143941302,Andreas Birk,39,48.0
+28292148,Tingnan Zhang,26,48.0
+1879232,J. Merel,28,48.0
+3197182,M. Unberath,35,48.0
+145670946,M. Hebert,107,48.0
+47968778,A. Schaefer,10,48.0
+121875989,Xiaojian Ma,18,48.0
+2886224,Marcin Dymczyk,16,48.0
+3202088,Jen Jen Chung,20,48.0
+145390715,Quang-Cuong Pham,31,48.0
+1679214,G. Dissanayake,52,48.0
+48870626,Nare Karapetyan,15,48.0
+1697493,Y. Aloimonos,53,47.0
+7136913,J. Leonard,74,47.0
+145726167,F. Ramos,40,47.0
+1750873,G. Beltrame,26,47.0
+145124475,R. Salakhutdinov,118,47.0
+2112766722,Yuichiro Tanaka,7,47.0
+40459512,Steven Jens Jorgensen,7,47.0
+2825517,D. Stoyanov,60,47.0
+1728609,Marc Hanheide,32,47.0
+1773227,S. Calinon,57,47.0
+145463096,David Hsu,56,47.0
+143724999,N. Roy,75,47.0
+2718552,Nima Fazeli,19,47.0
+29962027,Yutaro Ishida,4,47.0
+145466025,John Mawer,9,47.0
+2527420,Yevgen Chebotar,31,47.0
+145173149,A. Nisbet,18,47.0
+145141724,M. Luján,30,47.0
+102679833,R. Stolkin,41,47.0
+143970835,P. Pastor,32,47.0
+3235263,Ciro Potena,11,47.0
+1829964,Rares Ambrus,29,47.0
+2180336,Nils Bore,13,46.0
+3015563,C. Badue,19,46.0
+1397136266,Thiago Oliveira-Santos,26,46.0
+152624283,A. Cordero,4,46.0
+2064549276,David Becerra,3,46.0
+17818078,A. Irpan,21,46.0
+145312416,Jean-Baptiste Mouret,43,46.0
+14014703,Yasin Almalioglu,18,46.0
+3198259,L. Paull,36,46.0
+1756036,C. Rother,87,46.0
+40955452,André Brandenburger,7,46.0
+1765604,Junaed Sattar,28,46.0
+49153148,Chaoyang Song,16,46.0
+143819055,Ke Sun,10,46.0
+32027425,J. A. Ojea,13,46.0
+9181270,M. G. Jadidi,13,45.0
+2212120,U. Pattacini,24,45.0
+1387890355,H. Kress-Gazit,34,45.0
+144828045,B. V. Kumar,13,45.0
+1759078,Oren Salzman,18,45.0
+50513791,Qihan Yang,5,45.0
+3414373,M. Fehr,13,45.0
+2109290734,Yuying Chen,8,45.0
+2145911462,Zhengwei Wang,14,45.0
+1421686725,Sen Wang,25,45.0
+1817166,Clare R. Voss,28,45.0
+36661824,Manuel Wüthrich,13,45.0
+2285835276,Vincenzo Lomonaco,4,45.0
+2372948,M. Marge,18,45.0
+1486411393,Qi She,13,45.0
+6014852,Eric Heiden,16,45.0
+1418748076,Chuanlin Lan,6,45.0
+2113979070,Xinyue Hao,5,45.0
+49852306,H. Karaoğuz,10,45.0
+2396902,Tomás Hodan,20,44.0
+2988592,G. I. Parisi,18,44.0
+2115381054,Jason R. Wilson,8,44.0
+1703235,A. Cohn,49,44.0
+47924870,Saurabh Gupta,19,44.0
+36045639,Maciek Chociej,5,44.0
+143997370,Paul E. Baxter,27,44.0
+8458022,Stefano Dafarra,15,44.0
+27535721,F. Ebert,15,44.0
+1945056,F. Mastrogiovanni,28,44.0
+152710489,Ryan M. Watson,11,44.0
+145116380,Eric Jang,20,44.0
+3129376,Nawid Jamali,17,44.0
+3406363,Michal Uřičář,15,44.0
+3333169,Wenzhen Yuan,26,44.0
+2059171221,Glenn Powell,4,44.0
+8278386,J. Schicho,26,44.0
+30559411,Mohi Khansari,13,44.0
+2110278840,Hongbin Liu,40,44.0
+2993467,Rahul Shome,16,44.0
+2938121,V. Barasuol,20,44.0
+38656643,Hazem Rashed,15,44.0
+8838574,Sajad Saeedi,23,44.0
+1411376603,Juan Rojas,12,44.0
+31126209,Soshi Iba,17,43.0
+2542999,T. Lillicrap,69,43.0
+2508525,D. Budden,27,43.0
+1715051,Misha Denil,30,43.0
+7141040,Arul Selvam Periyasamy,12,43.0
+2157788328,Stephen L. Smith,35,43.0
+2207330,H. B. Amor,30,43.0
+70308463,L. Tai,19,43.0
+1798721,G. Dudek,48,43.0
+116394731,Vinicius B. Cardoso,9,43.0
+2259528736,B. Williams,52,43.0
+2113855227,H. La,38,43.0
+1699080,K. Arras,46,43.0
+2435984,Daniel Kappler,21,43.0
+2657155,Vincent Vanhoucke,33,43.0
+1757942,Feras Dayoub,28,43.0
+7434636,Krishna Murthy Jatavallabhula,25,43.0
+1760556,C. Stiller,57,43.0
+3407045,Zackory Erickson,24,43.0
+3357359,Tonci Novkovic,11,43.0
+2874057,Mustafa Mukadam,29,43.0
+2205333,Hee Rin Lee,18,42.0
+84514307,J. Long,34,42.0
+2147292,Daniel Hernández García,7,42.0
+49988044,Joseph E. Gonzalez,67,42.0
+2419277,Eugen Solowjow,16,42.0
+2264532708,Emanuele Vespa,6,42.0
+1868195,E. Schmerling,23,42.0
+144797536,S. Sastry,61,42.0
+144452150,Ian Abraham,16,42.0
+144930600,Fang Wan,12,42.0
+46931507,Yunfei Bai,17,42.0
+26351048,Andres Milioto,22,42.0
+2016840,Sergio Gomez Colmenarejo,21,42.0
+2447709,P. Cinquin,37,42.0
+2228874326,Paul H. J. Kelly,3,42.0
+2241522970,Andrew J. Davison,6,42.0
+145251029,J. Descotes,37,42.0
+8603131,Shaoshan Liu,28,41.0
+2435597,Yash Mulgaonkar,22,41.0
+2538810,F. Liebisch,29,41.0
+1759899,C. Fermüller,41,41.0
+2604352,Gilwoo Lee,10,41.0
+1735045,M. Meng,61,41.0
+38236002,Deepak Pathak,33,41.0
+3341726,Justinas Mišeikis,10,41.0
+1770415,K. Kondak,26,41.0
+39425333,E. Donlon,7,41.0
+93400474,Xi Chen,7,41.0
+2620712,Michael Watterson,13,41.0
+3174935,Wenshan Wang,18,41.0
+1802400,Justin W. Hart,17,41.0
+3025260,Aviv Tamar,39,41.0
+16288792,Gloria Beraldo,10,41.0
+1782798,Oliver Lemon,45,41.0
+145443442,R. Alami,54,41.0
+143646168,Shigang Yue,33,41.0
+145912604,W. Rogers,70,41.0
+39611591,Lucas Beyer,39,41.0
+9680224,Shreyas S. Shivakumar,13,41.0
+1959475,Torsten Sattler,56,41.0
+36665147,Alexander Hermans,19,40.0
+50880539,D. Goldman,50,40.0
+2743474,Devesh K. Jha,21,40.0
+2110646476,Liting Sun,24,40.0
+145767346,Tucker Hermans,32,40.0
+2087042664,Hao Su,14,40.0
+37471778,H. Blum,15,40.0
+145587209,N. Navab,57,40.0
+2218934681,T. Huang,15,40.0
+1805203,K. Choromanski,34,40.0
+2064770039,Alex Ray,7,40.0
+2119658026,Bo Yang,23,40.0
+145111106,Shuangyue Yu,12,40.0
+144348441,Dinesh Jayaraman,31,40.0
+49872143,C. McCool,35,40.0
+1687735,D. Maltoni,53,40.0
+1907889,Markus Giftthaler,15,40.0
+145738662,Mehran Armand,39,40.0
+1707640,S. Tixeuil,35,40.0
+2301161,Tony Belpaeme,45,40.0
+32990392,Somil Bansal,22,40.0
+144036711,Guillermo Gallego,37,40.0
+2762463,Akshara Rai,25,40.0
+1695302,D. Cremers,109,40.0
+2247162,Nora Ayanian,25,40.0
+47783376,Ding Zhao,30,40.0
+7845778,M. Hwang,19,39.0
+144199717,Peng Yun,12,39.0
+1753432,J. Schneider,58,39.0
+145419806,C. Ott,51,39.0
+2068057867,Robert W. Platt,28,39.0
+51020812,Gorka Olalde Mendia,4,39.0
+2028246830,Baoquan Chen,62,39.0
+34701186,Sebastian Schüller,8,39.0
+2038264,F. Dellaert,71,39.0
+145830541,Angel X. Chang,46,39.0
+3202888,C. Bonial,20,39.0
+145442298,R. Fitch,30,39.0
+30144577,Rohan Chandra,22,39.0
+50227009,Uttaran Bhattacharya,19,39.0
+2471596,Kim Baraka,10,39.0
+3428294,H. Kalita,11,39.0
+1443765502,Peide Cai,17,39.0
+145641013,David Held,61,39.0
+19231037,V. Iglovikov,18,39.0
+31022305,W. Merkt,20,39.0
+2014763,Jason N. Gross,25,39.0
+48751979,Yuqian Jiang,13,39.0
+2003313,S. Lukin,18,39.0
+48313894,M. Allan,20,38.0
+49799407,Jared Strader,11,38.0
+1737330,K. Nagata,20,38.0
+70226956,A. Agogino,43,38.0
+143888607,I. Petrović,32,38.0
+33932184,Pulkit Agrawal,40,38.0
+145350537,Bruno Lacerda,19,38.0
+39793897,Michael Bloesch,24,38.0
+1710872,T. Brox,97,38.0
+1715489,M. Azizian,16,38.0
+143693749,S. Chakravorty,18,38.0
+144918851,Marc Toussaint,49,38.0
+35047644,K. Fujimura,45,38.0
+143903367,M. Campbell,36,38.0
+1749513,Nicolas Bredèche,24,38.0
+40517238,C. Heckman,18,38.0
+1747706,D. Berenson,39,38.0
+1792217,O. C. Jenkins,37,38.0
+1690623,Rangaprasad Arun Srivatsan,16,38.0
+32469503,Balakumar Sundaralingam,24,38.0
+153469888,H. Wang,10,38.0
+1880747,Helen Oleynikova,24,38.0
+2058284610,Manuela Veloso,3,37.0
+1434801262,E. Fosch-Villaronga,24,37.0
+1679825,A. Lilienthal,52,37.0
+2266326,Federico Tombari,59,37.0
+1808676,Vikas Sindhwani,50,37.0
+1577857644,Francisco S. Melo,6,37.0
+2055975387,Peng Yin,20,37.0
+144138312,Jeffrey Mahler,25,37.0
+3025634,Serge Thill,19,37.0
+143898375,N. Ahmed,17,37.0
+102695412,Madeleine E. Bartlett,7,37.0
+50748132,Fabian Schilling,10,37.0
+143844336,D. Puig,32,37.0
+1399872060,L. Tickle-Degnen,34,37.0
+148323146,Valentina De Tommasi,2,37.0
+2051273945,Shuangyi Wang,12,37.0
+153015004,Joan Oliver,5,37.0
+145759966,Amir Sadeghian,18,37.0
+2602114,Kuan-Ting Yu,11,37.0
+39554170,Jainendra Shukla,11,37.0
+9297524,Cindy L. Bethel,21,37.0
+7373730,J. Bongard,45,37.0
+40648373,P. Chevalier,13,37.0
+144863550,Yu Xiang,31,37.0
+1740159,Yisong Yue,58,37.0
+1727384,E. Demaine,75,37.0
+1398495179,J. Albó-Canals,13,37.0
+2346045,Ivan Marković,19,37.0
+1831485,Zherong Pan,20,37.0
+2573148,C. Dornhege,22,37.0
+3414541,Philipp Lottes,21,37.0
+40547932,F. Borrelli,75,37.0
+49998610,L. Jamone,26,37.0
+1398909021,J. Santos-Victor,43,37.0
+9651579,Qinghai Liao,10,37.0
+7916239,Rochelle J. Mendonca,9,37.0
+39966601,M. Mohan,5,37.0
+2109889735,M. Johnson,20,37.0
+143943613,J. Favela,35,37.0
+1412049059,Dagoberto Cruz-Sandoval,12,37.0
+1401066304,J. O’Kane,23,37.0
+37019579,R. F. Polak,4,37.0
+1450808413,R. Mancin,2,37.0
+2462512,D. Meger,28,37.0
+50768958,Pinxin Long,13,37.0
+40368831,L. Dupuy,12,37.0
+18150047,D. May,28,37.0
+80174181,Kenna Baugus,4,37.0
+2117815187,Min Jun Kim,12,37.0
+2256421,Zachary Henkel,9,37.0
+143943688,Jay Young,9,37.0
+26336089,Tingxiang Fan,15,37.0
+5706740,F. Benini,24,37.0
+3331786,Markus Wulfmeier,23,37.0
+1684099,T. Taniguchi,29,37.0
+47397982,G. Viglietta,18,36.0
+1783240,R. Voyles,26,36.0
+8307674,Erdem Biyik,21,36.0
+71692259,Stephen Tian,12,36.0
+84130061,F. Pomerleau,32,36.0
+1899992,Avi Singh,16,36.0
+3160299,Martin Jägersand,34,36.0
+3411791,W. Hönig,20,36.0
+2432326,L. Cohen,16,36.0
+1709606,N. Bellotto,26,36.0
+1686032,Petar Kormushev,24,36.0
+9084330,A. Agogino,34,36.0
+145564537,Jiri Matas,94,36.0
+2970150,Florian Golemo,11,36.0
+145870420,Zachary Taylor,21,36.0
+145581493,Joschka Boedecker,29,36.0
+1698835,Volkan Isler,40,36.0
+143775918,E. Hawkes,48,36.0
+2670157,A. Clodic,21,36.0
+7335833,K. Bodie,13,36.0
+145792378,Bernhard Rumpe,55,36.0
+2241521853,Michael F. P. O'Boyle,3,36.0
+144034308,M. Garratt,31,36.0
+145929758,Fadri Furrer,13,36.0
+36676204,Nicholas Ohi,7,36.0
+4469389,Barbara Bruno,20,36.0
+144734075,Yu Gu,26,36.0
+51036252,A. Calvo,3,36.0
+1388625091,Bohuan Xue,7,36.0
+2168275762,Steve Furber,7,36.0
+3027097,Jeffrey Ichnowski,26,36.0
+2312500,Harry Wagstaff,8,36.0
+1682587,M. Zillich,21,36.0
+1829158,Nemanja Djuric,25,36.0
+1682235,K. Althoefer,58,36.0
+121364177,L. Kunze,9,36.0
+2537882,R. Kojcev,10,36.0
+40637345,Florian Tschopp,11,36.0
+144065403,Cong Gao,14,36.0
+145264199,Kai Xu,49,35.0
+19206919,Laura H. Blumenschein,16,35.0
+145895122,Stefano Rosa,16,35.0
+3282115,Pedro Miraldo,15,35.0
+3393217,Dhiraj Gandhi,13,35.0
+145371551,Maxim Likhachev,49,35.0
+1737531,G. Grisetti,43,35.0
+2110721866,Kuan-Lin Chen,4,35.0
+39832696,Bernd Pfrommer,10,35.0
+1722151,Dimos V. Dimarogonas,64,35.0
+35628582,Kris K. Hauser,39,35.0
+145111960,Ming Liu,84,35.0
+1774493,E. Feron,55,35.0
+2148583,A. Nakhaei,17,35.0
+7455600,Martina Zambelli,11,35.0
+1912308,G. Nikolakopoulos,42,35.0
+143787583,Ali Farhadi,77,35.0
+3261597,Nikhil Chavan Dafle,12,35.0
+143805211,A. Torralba,140,35.0
+2248552,Sehoon Ha,26,35.0
+40428703,S. Krishnan,31,35.0
+40809105,Sukai Wang,14,35.0
+48117831,Christian A. Mueller,11,35.0
+3040583,A. Mousavian,34,35.0
+1967104,David C. Hogg,45,35.0
+48201226,Paul Duckworth,15,35.0
+1765407,G. Konidaris,49,34.0
+48444584,Hai Lin,37,34.0
+2066306008,Lorenzo Pellegrini,11,34.0
+2109868694,Liang Ma,3,34.0
+25884999,Nived Chebrolu,19,34.0
+40238512,Alexander W. Winkler,17,34.0
+50322310,Di Xie,24,34.0
+3105815,Meiqing Wu,14,34.0
+89504302,Greg Wayne,33,34.0
+77410925,Duvindu Piyasena,4,34.0
+50527812,T. Ogata,37,34.0
+3153720,A. Prete,24,34.0
+1736403,P. Vela,40,34.0
+31943350,Jonathan Tremblay,27,34.0
+2152798488,Yang Liu,8,34.0
+2108194893,Zhe Wang,7,34.0
+46398631,Yunhui Liu,45,34.0
+3010833,Soonyong Song,5,34.0
+2311751,Youngsung Son,5,34.0
+145950787,T. Ward,32,34.0
+3312309,Yonatan Bisk,43,34.0
+2110422084,Jianwen Wu,7,34.0
+15820310,F. Hogan,14,34.0
+35337770,Tin Lun Lam,23,34.0
+1907802,Ali Ghadirzadeh,13,34.0
+1725225,S. Lam,19,34.0
+52133219,Eoin Brophy,13,34.0
+2154894226,Yangsheng Xu,8,34.0
+3033284,B. Caputo,57,34.0
+2048859810,Qi Liu,5,34.0
+1772389,J. Piater,35,34.0
+2406328,Junqiao Zhao,18,34.0
+2108514674,Arbaaz Khan,12,34.0
+144116765,K. Sreenath,53,34.0
+144193296,S. Hutchinson,45,34.0
+2155558551,Lin Yang,2,34.0
+2108022024,Shuyang Zhang,6,34.0
+3120453,Lorenzo Sabattini,29,34.0
+2512607,Y. Domae,13,34.0
+1836885,B. Argall,29,34.0
+1842317,Qiaoyong Zhong,11,34.0
+46696601,Liguang Zhou,9,34.0
+40996591,Heechul Bae,7,34.0
+3290437,Shiliang Pu,48,34.0
+144971290,K. Yamane,36,34.0
+47985172,S. Tunyasuvunakool,17,34.0
+1666814028,G. Graffieti,9,34.0
+39680655,Guoquan Huang,39,34.0
+2972920,E. Bastianelli,17,34.0
+145454795,C. Hayes,8,34.0
+2061132013,Jennifer Nguyen,3,34.0
+1665048469,Vidit Goel,9,34.0
+48857819,C. de Wagter,19,34.0
+2772695,Debdoot Sheet,24,34.0
+145608731,Nanning Zheng,60,34.0
+117188550,Hyonyoung Han,5,34.0
+2355828,Tolga Birdal,27,34.0
+1666843373,Sathursan Kanagarajah,2,34.0
+2109551678,Somesh Kumar,7,34.0
+144530425,C. Berger,24,33.0
+19275599,A. Rajeswaran,33,33.0
+4114011,Stephen McCrory,10,33.0
+1746229,M. Beetz,65,33.0
+6817951,Arthur Petron,5,33.0
+48693244,J. Stein,49,33.0
+2758571,Ken Caluwaerts,22,33.0
+1956361,M. Veloso,80,33.0
+1763086,Alexei A. Efros,110,33.0
+2144167738,Jianwei Zhang,16,33.0
+144828948,Scott E. Reed,27,33.0
+2133436393,Shuang Li,11,33.0
+2038490,Ron Artstein,31,33.0
+51436910,Hongzhuo Liang,15,33.0
+1692874,S. Kodagoda,30,33.0
+1726066,Ashesh Jain,15,33.0
+143617697,Tae-Kyun Kim,47,33.0
+3352747,Tanmay Randhavane,17,33.0
+2256733319,Takashi Morie,3,33.0
+2328602,Devendra Singh Chaplot,24,33.0
+3444893,Rogerio Bonatti,17,33.0
+2108608469,M. Wang,63,33.0
+49181382,Fang-Chieh Chou,15,33.0
+1874200,Henggang Cui,18,33.0
+2086195,W. Wolfslag,13,33.0
+1815138,A. Saffiotti,48,33.0
+32545941,Michael Pantic,12,33.0
+1771194,David Filliat,34,33.0
+2065741038,Lilian Weng,8,33.0
+3179381,Kaiyu Hang,23,33.0
+144518646,D. Traum,58,33.0
+7622023,Héctor García de Marina,18,33.0
+1852064,Kimberly A. Pollard,14,33.0
+46292812,G. Kahn,20,33.0
+49914007,Cassidy Henry,6,33.0
+144786679,L. Riek,34,33.0
+145303638,M. Bolla,61,33.0
+37904782,M. Baumann,12,33.0
+32808832,Yuta Nishimura,2,33.0
+2226832115,Kentaro Nakamura,1,33.0
+93515420,Daichi Kamimura,3,33.0
+1572500910,K. Kanamaru,1,33.0
+2074806631,Yushi Abe,3,33.0
+1410750412,Tomohiro Ono,5,33.0
+1388132815,Aditya Ganapathi,8,33.0
+2152849112,Yang Yu,8,33.0
+8405939,Erik Wijmans,13,33.0
+1387872831,Ryan Hoque,16,33.0
+1805668,V. Reddi,46,33.0
+144601425,M. Marchal,39,33.0
+36297365,J. Giraud,19,33.0
+152697953,Hsun-An Chiang,2,32.0
+144699172,S. Bonnabel,37,32.0
+116264151,Tobias Kortner,1,32.0
+3386922,D. Hebesberger,9,32.0
+2046346,P. Chedmail,13,32.0
+1904606,Lenka Mudrová,5,32.0
+46478443,Junlin Yang,11,32.0
+3393603,Ferdian Jovan,9,32.0
+39967356,Christopher Burbridge,11,32.0
+87494652,M. Reddiboina,7,32.0
+30644399,Tran Hiep Dinh,11,32.0
+34319048,Alex Varghese,11,32.0
+26916449,A. Dobrenkii,2,32.0
+1767160,I. Havoutis,27,32.0
+3276066,Marius Pedersen,25,32.0
+2097756124,Q. Ha,17,32.0
+143633133,R. Clark,19,32.0
+35726760,A. Mohammed,12,32.0
+29895917,Evangello Flouty,9,32.0
+35982249,A. Kori,13,32.0
+2421516,A. Aldoma,12,32.0
+145131218,C.-S. Shih,3,32.0
+9735732,R. Mendel,15,32.0
+120281016,Xingtong Liu,10,32.0
+1785853,Oliver Kroemer,36,32.0
+46251934,Juntang Zhuang,17,32.0
+1491035169,Guinther Saibro,3,32.0
+2222659,Sophia Bano,18,32.0
+1827676,C. Palm,29,32.0
+144325358,J. M. Santos,10,32.0
+119807740,Jaime Pulido Fentanes,1,32.0
+1793883,F. Bullo,79,32.0
+2716924,Thomas Faulhammer,5,32.0
+3414673,Farshid Alambeigi,22,32.0
+1491038833,Anubhav Reddy,1,32.0
+38353340,D. Rauber,9,32.0
+1403539731,Félix Fuentes-Hurtado,9,32.0
+1707623,Y. Gatsoulis,10,32.0
+2053121,Ganapathy Krishnamurthi,25,32.0
+122547040,Muhannad Al-Omari,12,32.0
+48758316,E. Chinellato,18,32.0
+2064772,Felix Berkenkamp,22,32.0
+50981113,Muhamad Risqi U. Saputra,12,32.0
+1397958668,L. Maier-Hein,53,32.0
+2209847,Abdeslam Boularias,25,32.0
+144368914,P. Goebel,6,32.0
+1715898,D. Koditschek,65,32.0
+49147261,R. Hartley,12,32.0
+7862218,Yeshasvi Tirupachuri,9,32.0
+30238172,David Howard,14,32.0
+2591708,Jianlan Luo,11,32.0
+2148791672,X. Ding,23,32.0
+2107879,S. Hill,19,32.0
+144705062,Piotr Wojciech Mirowski,27,32.0
+3152281,Y. Aytar,30,32.0
+2229921,K. Tadakuma,24,32.0
+2767923,Shishir N Y Kolathaya,20,32.0
+2237986488,Brian Ichter,11,32.0
+2063053733,Stefan Milz,18,32.0
+1707693,S. Fekete,41,32.0
+2106736,Travis Manderson,12,32.0
+143942774,K. Rhode,48,32.0
+143837012,Jingwei Song,12,32.0
+50843456,Evgeny V. Tsykunov,9,32.0
+2870031,Timothy Sandy,14,32.0
+2228323,M. Felsberg,54,32.0
+2965906,D. Nikovski,25,32.0
+3395070,Imanol Luengo,17,32.0
+1491042762,Rahim Kadkhodamohammadi,1,32.0
+47515221,S. Speidel,46,32.0
+2061582141,T. Schneider,12,32.0
+1771018,U. Schultz,21,32.0
+2462340,S. Bodenstedt,32,32.0
+48671275,S. Kondo,16,32.0
+2621393,J. Issac,9,32.0
+47381059,S. Leger,19,32.0
+1757722,A. Franchi,53,32.0
+2757219,Marco Imperoli,5,32.0
+65994620,Karl Holmquist,5,31.0
+145346217,G. D. Croon,34,31.0
+1381162503,Francesco Porcini,7,31.0
+68977479,S. Mallya,7,31.0
+1764546,M. Zavlanos,40,31.0
+1752184,Zeyu Ren,8,31.0
+1783797,K. Nordberg,14,31.0
+1731468,N. Mansard,45,31.0
+3286546,D. Chiaradia,15,31.0
+1500370330,Noah Siegel,14,31.0
+35121696,Luigi Nardi,23,31.0
+73771096,Paolo Guria,3,31.0
+1691444,H. Hastie,24,31.0
+30548737,Sina Sharif Mansouri,17,31.0
+1726415,Alexander Toshev,34,31.0
+48399299,D. A. Robb,14,31.0
+35407423,Ronald P. A. Petrick,25,31.0
+2665873,Jesse Thomason,27,31.0
+1731691,Stewart Worrall,23,31.0
+51310115,Victor Reijgwart,12,31.0
+2486829,Claudio Zito,10,31.0
+1683376,Matthew Giamou,13,31.0
+2732737,Konstantinos Bousmalis,20,31.0
+1719776,N. Santoro,53,31.0
+3468502,Shuangqi Luo,4,31.0
+1399984283,Jui-Te Huang,6,31.0
+1390033049,David Feil-Seifer,29,31.0
+3344956,K. Harada,26,31.0
+47275181,Caner Sahin,10,31.0
+144401061,Vitchyr H. Pong,14,31.0
+2109591652,Hsueh-Cheng Wang,10,31.0
+49490459,Pin-Wei Chen,3,31.0
+143997049,S. Anavatti,33,31.0
+20908549,Margaret M. Coad,11,31.0
+144418842,T. Drummond,45,31.0
+35428852,H. Sommer,16,31.0
+3013011,Petter Ögren,27,31.0
+31014585,Cagri Kilic,8,31.0
+2108602191,Yi-Wei Huang,4,31.0
+144157872,Saurabh Gupta,26,31.0
+40367557,Ioannis V. Papaioannou,12,31.0
+1765955,S. Doncieux,30,31.0
+50101791,Weipeng He,7,31.0
+145406976,H. Peng,80,31.0
+119597346,Ciarán Hughes,16,31.0
+10909315,Tianhe Yu,29,31.0
+3424093,Sumanth Chennupati,8,31.0
+2065769024,Lukas Schaupp,3,31.0
+2046135,S. Gu,41,31.0
+2310695,P. Giguère,34,31.0
+9387083,A. D. L. Fortelle,30,31.0
+2808839,Srivatsan Krishnan,14,31.0
+1750009,P. Flocchini,48,31.0
+145426968,E. Hoffman,19,31.0
+1719610,J. Odobez,48,31.0
+2126051150,A. Yazdani,23,31.0
+2745667,P. Motlícek,30,31.0
+10252437,Brian Yang,6,30.0
+2774325,René Ranftl,33,30.0
+7513152,Francisco Javier Andrade Chavez,10,30.0
+144019526,Michael Everett,18,30.0
+143649751,P. Neto,31,30.0
+1820515,H. Chitsaz,20,30.0
+2896212,Fangyi Zhang,14,30.0
+9946431,Chaitanya Mitash,11,30.0
+2060870980,Lars Rosenbaum,9,30.0
+1390046746,David Fridovich-Keil,21,30.0
+2988125,Vytas SunSpiral,29,30.0
+2064448848,Chen Ye,12,30.0
+2828083,Peijun Zhao,17,30.0
+144533934,Di Feng,12,30.0
+1842776,A. Pandey,22,30.0
+1761802,A. Sgorbissa,30,30.0
+35888177,Marios Xanthidis,11,30.0
+48186677,Yuxiang Sun,28,30.0
+2145183180,Donghyun Kim,15,30.0
+34903901,Chris Amato,33,30.0
+3128110,J. A. Stork,22,30.0
+41017024,Andrei Cramariuc,11,30.0
+2603859,Filipe Wall Mutz,11,30.0
+1764675,I. Kolmanovsky,63,30.0
+144400750,A. Girard,35,30.0
+2058921025,Natalia Díaz Rodríguez,17,30.0
+46505857,Slobodan Ilic,46,30.0
+7580234,Rânik Guidolini,8,30.0
+144497394,Mahardhika Pratama,36,30.0
+2288929,W. Winterhalter,6,30.0
+1404112858,K. Driggs-Campbell,25,30.0
+1723059,H. Christensen,59,30.0
+153652147,J. Malik,62,30.0
+1379968209,Rae Jeong,8,30.0
+41016704,Kristian Hartikainen,10,30.0
+2346231,Matthew Gadd,17,30.0
+37586303,S. Nikolaidis,32,30.0
+22530418,J. George,15,30.0
+2498428,Xuguang Lan,20,30.0
+145572541,Daolin Ma,13,30.0
+1706075,M. Dogar,23,30.0
+1860631,A. Censi,30,30.0
+2765564,Thanard Kurutach,9,30.0
+7214209,Hanbo Zhang,13,30.0
+118876890,Maxime Caniot,3,30.0
+145251585,G. Clark,23,30.0
+1743020,J. Kosecka,45,30.0
+51243670,Chizhao Yang,8,29.0
+153432684,Devi Parikh,82,29.0
+36135096,Kyle Lassak,5,29.0
+1830203,Antti Tammela,10,29.0
+1920448,Olivier Canévet,10,29.0
+34742006,Andrea Vanzo,10,29.0
+2108521492,Yixin Du,3,29.0
+31980290,A. Deshmukh,13,29.0
+2216790,A. Shafti,16,29.0
+2348917,B. Craenen,13,29.0
+32207483,Syler Wagner,3,29.0
+2122024542,Dong Han,3,29.0
+144474423,M. Liu,3,29.0
+51251442,Benjamin Buzzo,2,29.0
+1742820,D. Floreano,81,29.0
+2572430,Yuanzhouhan Cao,13,29.0
+2144401795,Yandong Liu,4,29.0
+48559600,Zhenhua Xu,11,29.0
+34923062,Mary Ellen Foster,26,29.0
+2109440372,Yuxiang Sun,8,29.0
+9127266,Vincent Kee,5,29.0
+79797148,Guilhem Buisan,7,29.0
+2069504000,S. Jha,3,29.0
+145489302,A. Mazel,11,29.0
+10674664,S. Rathinam,34,29.0
+2396328,Jules Waldhart,4,29.0
+101099752,P. Singamaneni,8,29.0
+1692929,A. Cangelosi,48,29.0
+3203916,Y. Latif,17,29.0
+1717724,O. Brock,52,29.0
+1381631604,Guillaume Sarthou,7,29.0
+2110827238,Jun Jin,10,29.0
+65778007,Yoan Sallami,3,29.0
+1404191027,Amandine Mayima,4,29.0
+3142556,P. Sermanet,38,29.0
+38057172,A. Jacobson,15,29.0
+35186742,Marketta Niemelä,20,29.0
+145524951,Shan Luo,25,29.0
+1442230270,Päivi Heikkilä,18,29.0
+51893076,Kathleen Belhassein,6,29.0
+3393697,S. M. Zadeh,13,29.0
+2110737863,M. Watanabe,8,29.0
+2108270996,Wenshuo Wang,32,29.0
+31518744,Rémy Siegfried,6,29.0
+1402638247,Á. Martínez-González,7,29.0
+9577885,Hanna Lammi,8,29.0
+2405565,Chen Wang,18,29.0
+31435167,Mitchell Hebert,5,29.0
+2150445980,David M. S. Johnson,3,29.0
+2550467,J. A. G. Higuera,13,29.0
+1634446892,Zitong Guo,8,29.0
+21638047,Zhengyong Chen,4,29.0
+2108962400,Yingbing Chen,8,29.0
+1689803,Cédric Pradalier,31,29.0
+1800422,Jianfeng Gao,97,29.0
+8527563,Shikhar Bahl,20,29.0
+9749111,Delong Zhu,18,29.0
+2726592,Jasmine Hsu,15,29.0
+152571846,A. Yousefi-Koma,23,29.0
+17805658,Guangrui Li,4,29.0
+1636890268,Xupeng Xie,4,29.0
+2118082597,Jie Cheng,18,29.0
+3316586,Fulong Ma,7,29.0
+1695016,F. Pirri,30,29.0
+6454541,Jacky Liang,14,29.0
+1830455078,Lu Gan,6,29.0
+2159895,Liao Wu,19,29.0
+2115347250,Tianyu Liu,5,29.0
+35198686,Joseph J. Lim,26,29.0
+3061255,Alexandre Coninx,13,29.0
+143683893,S. Bhatnagar,31,29.0
+1681236,L. Gool,189,29.0
+40578964,S. Kumar,17,29.0
+2066458600,Frank Michel,12,29.0
+2678110,Ross A. Knepper,35,29.0
+2701085,Han-Lim Choi,27,29.0
+2237194,Bertram Drost,12,29.0
+2778146,A. Ghosal,28,29.0
+2109210695,Xiaolong Wu,8,29.0
+1687839,Alban Laflaquière,9,29.0
+1729041,J. Canny,76,29.0
+1381740734,Peidong Yuan,6,29.0
+90631823,Thi Nguyen,7,28.0
+153279354,Fabio Ramos,21,28.0
+2082419046,Abhishek Sarkar,9,28.0
+3385588,A. Z. Zhu,15,28.0
+143648343,K. Pister,54,28.0
+48783268,Zheyuan Huang,4,28.0
+145543300,L. Robert,35,28.0
+152622103,A. Marco,9,28.0
+3450084,Sam Kriegman,15,28.0
+2232829,Qinbing Fu,14,28.0
+1679896,Yogesh A. Girdhar,18,28.0
+48716395,E. Burdet,56,28.0
+51172227,Jason Moulton,7,28.0
+1732672,A. Leonardis,63,28.0
+2143766006,Tsung-Han Lin,6,28.0
+121238711,Zexi Chen,9,28.0
+152453712,Xuesong Shi,12,28.0
+2108440466,Yimin Zhang,5,28.0
+34732654,David J. Yoon,14,28.0
+144332366,K. Alexis,49,28.0
+2379780691,Igor Gilitschenski,16,28.0
+144871539,D. Powers,30,28.0
+2108727657,Yunkai Wang,5,28.0
+5663878,Jiaoyang Li,24,28.0
+1707849,K. Karlapalem,33,28.0
+2436223,Giuseppe Antonio Di Luna,20,28.0
+2110662889,T. Lee,13,28.0
+2093403262,R. Ibrahimov,6,28.0
+2112050329,Fei Qiao,5,28.0
+2106754,Atil Iscen,21,28.0
+31627893,X. Ding,15,28.0
+9445057,M. A. Rana,12,28.0
+7607499,Yezhou Yang,68,28.0
+3100676,Marek Kopicki,17,28.0
+27587911,Ferran Alet,10,28.0
+2046815,B. Min,21,28.0
+2346481,C. Yoo,14,28.0
+8202756,Giovanni Sutanto,7,28.0
+2013300103,Yan Wu,18,28.0
+2540733,Tarik Tosun,13,28.0
+2108795581,Yuxiang Yang,11,28.0
+37673186,Yuanxin Wu,31,28.0
+1767631,M. Burri,25,28.0
+2130392,N. Hovakimyan,53,28.0
+1876589722,Florian Richter,18,28.0
+1391027880,Matthias Müller,16,28.0
+5665874,M. Fallon,38,28.0
+8277182,Thomas Gurriet,12,28.0
+2117693732,Henry Zhu,5,27.0
+36881095,Jonathan Scholz,19,27.0
+3138518,Hans-Peter Schröcker,17,27.0
+3223594,Ayonga Hereid,23,27.0
+47204689,Davinder Singh,7,27.0
+2108488231,Johnny Lee,11,27.0
+30507645,Romeo Orsolino,9,27.0
+32887979,Elia Kaufmann,22,27.0
+2110310817,Xin Jiang,11,27.0
+1680808,J. Rouat,23,27.0
+152715167,Stéphane Caron,20,27.0
+2426559,Dylan P. Losey,22,27.0
+2140658,Joseph W. Durham,12,27.0
+50994156,Aday Muñiz Rosas,3,27.0
+2057473,Vincent Berenz,15,27.0
+144581158,Yan Duan,23,27.0
+2109430872,Soon-Jo Chung,46,27.0
+47370841,Andrea V. Bajcsy,19,27.0
+152476851,Jethro Tan,5,27.0
+144516495,Fei Gao,22,27.0
+2109380617,Hongbin Lin,7,27.0
+1756622,B. Amrutur,24,27.0
+2054413852,Lu Gan,9,27.0
+8282805,Thomas Rothörl,7,27.0
+7658075,L. Lindenroth,14,27.0
+1978613,Ching-An Cheng,21,27.0
+38907816,Junghwan Back,16,27.0
+1770537,Deva Ramanan,91,27.0
+2110909893,Steven W. Chen,14,27.0
+1807006,M. Sitti,114,27.0
+2200654,M. Missura,13,27.0
+36066651,Shuai D. Han,12,27.0
+83755922,S. Aravecchia,6,27.0
+145043184,A. Walter,49,27.0
+1752536,M. Yamashita,37,27.0
+3021840,O. Elle,25,27.0
+1793882,N. Chevassus,7,27.0
+3267958,C. Andriot,19,27.0
+1771640,N. Chong,28,27.0
+46426514,Johannes Pfeifer,12,27.0
+120703894,Jonathan Lee,14,27.0
+1400348251,Elisa Rothacker-Feder,1,27.0
+1881675,A. Micaelli,16,27.0
+3245009,Antoine Rennuit,3,27.0
+153554184,S. Nardi,8,27.0
+1397874808,A. Fontenla,5,27.0
+47783130,Ding Zhao,29,27.0
+31232812,S. Voros,18,27.0
+2060980057,Tillmann Falck,3,27.0
+40622583,E. Meister,10,27.0
+145767216,D. Paulus,21,27.0
+7353741,Ahmad El Sallab,17,27.0
+152385340,Mo Chen,26,27.0
+143837078,S. Samavi,5,27.0
+1714016,F. Wörgötter,52,27.0
+145276578,Z. Kira,46,27.0
+34221329,M. Ahmad,16,27.0
+51877153,Keenan Burnett,11,27.0
+1886606,Vasileios Tzoumas,20,27.0
+2601599,F. Fleckenstein,5,27.0
+153342015,A. Singh,26,27.0
+39534622,Rika Antonova,17,26.0
+20796083,Robin Deuber,2,26.0
+9200530,Juan Carlos Niebles,61,26.0
+2055291154,Stephen James,22,26.0
+48617753,W. Ko,5,26.0
+26418382,Xintong Du,5,26.0
+48313860,Dmitry Kalashnikov,19,26.0
+35191235,Xuesu Xiao,41,26.0
+40566201,Bowen Baker,12,26.0
+1961300085,Maximilian Brunner,11,26.0
+2150258,Jung-Su Ha,15,26.0
+143795505,T. Bhattacharjee,27,26.0
+2152896409,Lingyun Xu,10,26.0
+32725720,Xingyou Song,14,26.0
+1832575,Steven Bohez,19,26.0
+1403805991,Dejanira Araiza-Illan,9,26.0
+1393616664,Gaurav Pandey,17,26.0
+47237027,Andreas Geiger,94,26.0
+47987193,Hongmin Wu,13,26.0
+49886336,A. Guardo,17,26.0
+32245472,Corey Lynch,20,26.0
+1399456249,M. Fisher,16,26.0
+2350512009,Konstantinos Karydis,5,26.0
+40579044,Marek Fiser,9,26.0
+2116952,G. Rosman,27,26.0
+51428078,Michael Danielczuk,18,26.0
+2836331,Ilya M. Afanasyev,16,26.0
+4137017,Felix Gervits,14,26.0
+35893472,Wenbo Gao,11,26.0
+2152635032,Inho Lee,3,26.0
+39220660,Shuangda Duan,5,26.0
+145285619,B. MacDonald,40,26.0
+1716551,Erwin Coumans,15,26.0
+40569523,Orion Taylor,5,26.0
+12392412,G. D. de Croon,17,26.0
+2064588,Sandy H. Huang,15,26.0
+3491300,C. Kanellakis,18,26.0
+145841847,Michael Burke,15,26.0
+145477387,P. M. Duong,6,26.0
+5743783,A. Foots,6,26.0
+3201827,Anton Leuski,30,26.0
+32743780,Edward L. Zhu,10,26.0
+4734949,Suraj Nair,20,26.0
+1794952,S. Tadokoro,48,26.0
+144900422,T. Q. Vinh,7,26.0
+2135386096,T. T. Hoang,6,26.0
+2766656,F. Pecora,28,26.0
+46737272,H. Kamide,17,26.0
+49686609,R. McAllister,20,26.0
+152721706,Scott Harper,6,26.0
+3110620,Jonas Degrave,15,26.0
+145919000,G. Moroz,13,26.0
+3082706,V. Daanen,13,26.0
+40235078,Marco Camurri,20,26.0
+39362824,A. Leroy,8,26.0
+2069505230,Thomas Low,13,26.0
+2460526,Federico Rossi,12,26.0
+77537854,Jaeryoung Lee,10,26.0
+1713675,N. Gans,26,26.0
+7908479,Rik Bähnemann,9,26.0
+3280431,M. Althoff,53,26.0
+1685737,Huijing Zhao,35,26.0
+40575781,Hadi Salman,21,26.0
+6807703,Pedro Piacenza,7,26.0
+2114024934,Lu Li,8,25.0
+14484808,Annie Xie,19,25.0
+34769239,Ryuki Tachibana,16,25.0
+2383894,Gennaro Notomista,22,25.0
+2285702,Giovanni De Magistris,14,25.0
+2376265922,Oren Salzman,8,25.0
+1817742,Andrew P. Sabelhaus,15,25.0
+2110966591,Li Sun,15,25.0
+3178531,Nicholas Rotella,8,25.0
+36023902,E. Wilhelm,16,25.0
+51152290,Joshua C. Triyonoputro,5,25.0
+1928511,Lauri Bishop,16,25.0
+69923638,T. Nygaard,10,25.0
+35904540,Murtaza Dalal,13,25.0
+46182292,Rahul Tallamraju,7,25.0
+1403835093,I. Ramirez-Alpizar,13,25.0
+1982539,L. Rozo,27,25.0
+2470383,Emre Ugur,25,25.0
+40929818,Thang To,7,25.0
+144496410,Mehmet Turan,19,25.0
+2152971913,Melody Liu,2,25.0
+2115207337,SangWook Park,7,25.0
+39063641,Ching-yao Chan,37,25.0
+1682745,Georgios Fainekos,40,25.0
+1711690,Y. Pétillot,43,25.0
+31717323,J. Dolan,40,25.0
+144470585,Kurt Gray,49,25.0
+2108479463,Jaemin Lee,11,25.0
+46389228,Alexander Sax,10,25.0
+38485317,De-An Huang,31,25.0
+4435379,Xinwen Zhou,8,25.0
+7880672,Shreyas Kousik,12,25.0
+2046438289,Qi Kong,11,25.0
+145454065,K. H. Low,38,25.0
+2118966517,Joshua Smith,9,25.0
+1834618,Erik Tomusk,6,25.0
+2322572,A. Rodchenko,6,25.0
+66398963,Thomas Debrunner,3,25.0
+2856040,T. Spink,10,25.0
+1778107,G. Chirikjian,56,25.0
+1694635,T. Delbrück,29,25.0
+2751492,Cosmin Gorgovan,7,25.0
+2238042,M. Khamassi,28,25.0
+2264483809,Andrew Webb,1,25.0
+1740222,Wee Sun Lee,55,25.0
+145003166,James Clarkson,6,25.0
+145587210,Nassir Navab,93,25.0
+8249414,Benson Kuan,3,25.0
+144287088,Wenchao Ding,14,25.0
+66079312,Kuba Kaszyk,6,25.0
+144185115,P. Tsiotras,52,25.0
+144885996,Ryan C. Julian,17,25.0
+1403934401,Pablo González-de-Aledo,2,25.0
+145291669,Bolei Zhou,71,25.0
+2242664092,G. Riley,4,25.0
+1963560,Christos Kotselidis,16,25.0
+2644436,Björn Franke,20,25.0
+2031160,Marius Beul,16,25.0
+7347502,Mårten Björkman,23,25.0
+31757592,J. Horgan,12,25.0
+2118069675,Ashish Kumar,15,25.0
+47645184,Alex Kendall,21,25.0
+1403998955,Gabriel Barth-Maron,14,25.0
+1813796,Zhaopeng Cui,34,25.0
+2264532732,Oscar Palomar,1,25.0
+1738089,Zoe McCarthy,15,25.0
+2145718,J. Mehling,10,25.0
+1690977,Dongheui Lee,36,25.0
+2486032,Rachel Holladay,13,25.0
+73729987,Tim Hertweck,10,25.0
+48519476,O. Scholz,14,25.0
+2347700,Sergej Popesku,3,25.0
+2377795003,Sebastian Trimpe,14,25.0
+70461341,Wenhao Yu,34,25.0
+12428576,Andreas Eitel,12,25.0
+3155289,J. Liedke,9,25.0
+2634261,Marvin Zhang,9,25.0
+2264532693,Nicolas Melot,1,25.0
+36031485,Shervin Javdani,12,25.0
+144373380,Coline Devin,22,25.0
+1711521,A. H. Qureshi,18,25.0
+39899748,Weiming Wang,15,25.0
+2784591,Zetao Chen,18,25.0
+145050702,Lihua Xie,113,25.0
+8559138,Andrea Tagliabue,18,25.0
+2254294500,Luigi Nardi,4,25.0
+2086169,Raja Humza,4,25.0
+1713814,Bin Fang,37,24.0
+2303064,Enwei Zhang,5,24.0
+46448093,Xinglian Zhang,3,24.0
+2121524,Menglong Ye,13,24.0
+1747356,L. Přeučil,26,24.0
+2777349,Diego Romeres,15,24.0
+49117498,Ioannis Kymissis,42,24.0
+1780524,J. Tani,38,24.0
+3046790,P. Mozer,30,24.0
+3107983,Gregory Hitz,15,24.0
+1699337,Y. Demiris,44,24.0
+1750570,T. Prescott,47,24.0
+144832491,E. Todorov,54,24.0
+7524644,Yewei Huang,6,24.0
+1789429,R. Murphy,58,24.0
+39863232,Andre Coelho,11,24.0
+1788881,Xudong He,20,24.0
+2762516,V. Hafner,24,24.0
+46196063,Mel Vecerík,11,24.0
+49686756,Ajay Mandlekar,31,24.0
+1559557905,Zijia Li,14,24.0
+3307788,N. Simaan,42,24.0
+29137627,Dan Barnes,9,24.0
+2053319727,Ian D. Miller,11,24.0
+48489403,M. Islam,33,24.0
+2075619,Konstantinos Chatzilygeroudis,20,24.0
+33344887,G. Lin,3,24.0
+144102268,T. Shen,11,24.0
+1766377,T. Schmickl,33,24.0
+2145280533,L. Liu,1,24.0
+35252898,N. Jansen,31,24.0
+1687597,D. Sorrenti,18,24.0
+1704998,Martin Törngren,36,24.0
+40401956,Leonard Hasenclever,28,24.0
+20580939,Antonio Loquercio,25,24.0
+1389996693,A. Moreau-Gaudry,20,24.0
+1779724,Sven Koenig,26,24.0
+2110784364,Lu Sun,4,24.0
+41020267,Lewen Cai,2,24.0
+3414274,Henri Rebecq,20,24.0
+144312818,I. Papadopoulos,28,24.0
+144064571,I. Pitas,80,24.0
+51138842,Lynne M. Weber,6,24.0
+2138933,H. Ravichandar,16,24.0
+1678366,U. Aickelin,48,24.0
+2106702981,James Harrison,18,24.0
+46240978,Paola Ardón,6,24.0
+145309589,N. T. T. Van,6,24.0
+145481920,E. Nebot,55,24.0
+145890843,J. Garibaldi,47,24.0
+3437780,Georg Wiedebach,6,24.0
+3402875,Zhanpeng He,12,24.0
+143891751,M. Travers,21,24.0
+3308345,Siyuan Dong,28,24.0
+2544547,Vishnu R. Desaraju,13,24.0
+39574278,Jianmin Ji,14,24.0
+47202040,Deirdre Quillen,6,24.0
+2143698489,Xiaolong Yang,4,24.0
+47669208,N. Mohan,7,24.0
+9489464,Linwei Zheng,7,24.0
+2683331,Yisheng Guan,26,24.0
+3149351,J. Moras,15,24.0
+38958903,Ruigang Yang,66,24.0
+2836234,A. H. Quispe,8,24.0
+12139064,Jake Bruce,11,24.0
+8140754,Benjamin Eysenbach,32,24.0
+40928869,Yulun Tian,10,24.0
+12423462,Maxime Petit,12,24.0
+2117798254,Dian Chen,7,24.0
+33557393,Kendall Lowrey,11,24.0
+121900503,Chaoqun Wang,21,24.0
+1412542845,Alexander Badri-Spröwitz,11,24.0
+2072248,Igor Gilitschenski,20,24.0
+101277445,J. P. Queralta,28,24.0
+46308120,Lingyun Chen,4,24.0
+2023891,S. Li,68,24.0
+1685718,Tomi Westerlund,37,24.0
+40022924,Sylvia L. Herbert,20,24.0
+145280698,J. Angeles,55,24.0
+145433219,Huaping Liu,47,24.0
+1690976,L. Rosasco,53,24.0
+3139050,Dimos Tzoumanikas,11,24.0
+145279513,M. Martins,8,24.0
+1727273,Luca Fiorio,10,23.0
+145439240,Michael Fulton,9,23.0
+2054411311,Bhairav Mehta,7,23.0
+1929055,H. Ahn,25,23.0
+3268248,Hejia Zhang,13,23.0
+2057763915,M. Hosseini,6,23.0
+39450819,D. Kraft,22,23.0
+8329387,Mathias Gehrig,21,23.0
+23996787,Ellande Tang,4,23.0
+7690426,P. P. B. D. Gusmão,13,23.0
+2715093,Sebastian Trimpe,20,23.0
+1713189,Greg Turk,57,23.0
+30933599,Alexander Clegg,19,23.0
+3169903,J. M. Wong,5,23.0
+1683608,K. Okada,41,23.0
+2068894907,James Davidson,13,23.0
+103657476,Eduardo Castelló Ferrer,11,23.0
+36405105,J. Das,21,23.0
+145036494,Alexandre Bernardino,40,23.0
+2093939303,K. Srinivasan,15,23.0
+31887286,A. T. Pas,12,23.0
+145564847,N. Hirose,17,23.0
+2587648,Tuomas Haarnoja,15,23.0
+2739544,S. Daftry,17,23.0
+66140469,Luiza Labazanova,6,23.0
+145527707,Zhe L. Lin,69,23.0
+2903226,Kate Saenko,82,23.0
+2060149,Jan Razlaw,7,23.0
+3336854,Bharath Gopalakrishnan,7,23.0
+7912420,Konrad Zolna,21,23.0
+2050212830,Alexander Novikov,21,23.0
+2609831,Abhinav Valada,33,23.0
+31568090,Jacob Varley,16,23.0
+145292735,Steven L. Waslander,44,23.0
+144384764,Nathan Michael,50,23.0
+2087813,D. Buongiorno,19,23.0
+2700360,Szymon Sidor,12,23.0
+49680565,Luqi Wang,10,23.0
+143671620,Phuong D. H. Nguyen,11,23.0
+2542753,Lucas Janson,26,23.0
+49897080,Claudia Latella,11,23.0
+27558790,Lorenzo Rapetti,11,23.0
+145213709,Kuan Fang,15,23.0
+144169294,Hongkai Wen,27,23.0
+2108691450,Wenbin Li,28,23.0
+145343838,Andreas Krause,91,23.0
+1800730,S. Sukkarieh,56,23.0
+2058053994,David Lane,4,23.0
+1754001,Miroslav Kulich,17,23.0
+1715782,Patrick van der Smagt,44,23.0
+144761754,Mark L. Mote,11,23.0
+1483569175,Kai Yuan,10,23.0
+144086037,J. Gaudiot,29,23.0
+1869986,K. Sammut,24,23.0
+12701031,Yuzhe Qin,22,23.0
+1834058,Caelan Reed Garrett,23,23.0
+1882027,H. Admoni,26,23.0
+144818271,Aaron T. Becker,21,23.0
+1693167,A. Deguet,26,23.0
+1762032,F. Dong,24,23.0
+36076404,Sudeep Dasari,21,23.0
+143901333,Lin Shao,18,23.0
+48155991,K. Hirota,49,23.0
+153597007,Masood Dehghan,14,23.0
+50991857,David Mayoral Vilches,2,23.0
+2205167,V. Zimmer,16,22.0
+144182454,Sung-eui Yoon,37,22.0
+15593386,Ignasi Clavera,12,22.0
+2107229159,C. Tan,3,22.0
+145183907,Alberto Gómez,19,22.0
+2064702575,Chao Qu,12,22.0
+36877035,N. Toussaint,18,22.0
+2423933,Karl Van Wyk,19,22.0
+144565371,P. Pérez,67,22.0
+145337318,T. Kröger,24,22.0
+144366376,M. Cao,50,22.0
+40627674,Tara P. Fletcher,4,22.0
+2387189,Anirudh Vemula,9,22.0
+2632932,S. Magg,20,22.0
+2152661970,Xin Huang,12,22.0
+2836353,T. Kollar,31,22.0
+2822732,Shromona Ghosh,15,22.0
+2696367,A. Ballardini,12,22.0
+50693459,C. Knight,14,22.0
+49681316,Li Wang,12,22.0
+40022206,E. Skelton,16,22.0
+2467999,B. Fuerst,20,22.0
+15842365,G. Boéris,8,22.0
+145715181,J. Simpson,41,22.0
+4682896,Dharmintra Pasupathy,30,22.0
+1681918,Tokuo Tsuji,20,22.0
+2111007350,Anisha Singh,5,22.0
+1773058,Y. Noh,29,22.0
+145849867,Li Tang,27,22.0
+1717846,J. Hajnal,81,22.0
+40094154,Vu Pham,4,22.0
+37968006,Arun Ahuja,21,22.0
+33938383,J. Matthew,22,22.0
+50089657,J. Housden,11,22.0
+3294658,Jim Mainprice,16,22.0
+40264248,D. Lloyd,18,22.0
+2684226,Aniruddha Kembhavi,48,22.0
+144172811,G. Ranade,19,22.0
+6965856,Peter Anderson,16,22.0
+32262212,R. Ramachandran,13,22.0
+145987167,R. Razavi,56,22.0
+40379773,G. Georgakis,11,22.0
+51453786,V. Usenko,17,22.0
+50219447,Zheng Wang,58,22.0
+11776856,Rachel Schlossman,4,22.0
+1729763,Valentin Peretroukhin,12,22.0
+51216070,Margarita Grinvald,5,22.0
+46637939,M. Macklin,30,22.0
+2071234033,Abraham Schneider,2,22.0
+1697655,G. Mariottini,24,22.0
+1733356,Girish V. Chowdhary,42,22.0
+40811261,E. Ricci,55,22.0
+38286801,Massimiliano Mancini,24,22.0
+2687767,Jana Tumova,26,22.0
+2467565,N. Lepora,36,22.0
+51260891,Lukas Bernreiter,12,22.0
+46740059,Luigi Palmieri,18,22.0
+51451149,Giulio Romualdi,10,22.0
+2687386,Siddharth Mayya,16,22.0
+2125031571,Jiachen Li,26,22.0
+9366973,Jacob Lambert,8,22.0
+39655124,V. T. Hoang,7,22.0
+3195183,Anusha Nagabandi,12,22.0
+1773013,R. Fearing,68,22.0
+1688057,Asim Munawar,16,22.0
+2682660,C. Papachristos,32,22.0
+30401303,Wei Jiang,73,22.0
+2107958221,Jingwei Zhang,15,22.0
+7547605,Jan Quenzel,17,22.0
+1585143388,Sanjeev Kanoria,4,22.0
+2112451040,Yuto Lim,3,22.0
+9443804,Linting Guan,7,22.0
+3212346,Q. Tran,5,22.0
+1863599,T. Reid,15,22.0
+1399026483,Javier Ruiz-del-Solar,31,22.0
+1989550,R. Chipalkatty,8,22.0
+1399503240,Shahab Heshmati-alamdari,19,22.0
+3411945,Caitlyn E. Clabaugh,9,22.0
+2142834,Kaveh Fathian,13,22.0
+30909439,Chi-Fang Chen,14,22.0
+2110578218,Chia-Hung Dylan Tsai,1,22.0
+144350187,C. Cifuentes,29,22.0
+3045942,Vladan Radosavljevic,25,22.0
+3435397,K. Lua,21,22.0
+1405934610,Sin-Kiat Lim,1,22.0
+1398107789,Yu-Jen Menn,1,22.0
+1492111656,Jhih-Ying Li,1,22.0
+2116765834,Chun-Yi Lin,1,22.0
+2110520399,Chao-Chun Hsu,4,22.0
+1392445851,Ya-Jou Lan,1,22.0
+2334524893,Yu-Xuan Chen,2,22.0
+2108610126,Yen-Hsiang Huang,3,22.0
+1392236636,Ya-Hsiu Hsieh,1,22.0
+2116733876,Liang Zhao,19,22.0
+2115402300,Hsiao-Sheng Chen,1,22.0
+30986805,Shih-Hsing Liu,2,22.0
+146378002,Ching-Tang Hung,3,22.0
+47279463,Yu-Chieh Hsiao,3,22.0
+9942891,Ni-Ching Lin,5,22.0
+51290986,Tzu-Kuan Chuang,3,22.0
+2065152329,Christian Witt,9,22.0
+143719278,F. Kirchner,37,22.0
+144906568,J. Norberto Pires,26,22.0
+49448906,C. Papadopoulos,21,22.0
+2122901357,Tao Yang,9,22.0
+1703336,C. Manzie,36,22.0
+2398271,In-So Kweon,64,22.0
+152297728,Nan I. Li,17,22.0
+2794163,D. Oetomo,28,22.0
+26418330,Timothée Lesort,19,22.0
+3164672,Changliu Liu,29,22.0
+3354627,Thanh-Toan Do,33,22.0
+2111542498,Long Wang,15,22.0
+9578995,Rishi Shah,7,22.0
+1723948,H. Koppula,19,22.0
+1388583423,Peter Choong,16,22.0
+47120884,Daniel Angelov,6,22.0
+16312430,A. G. Chavez,7,22.0
+2146331974,Tianhao Zhang,9,22.0
+51486585,Abhik Singla,5,22.0
+1808349,Serge Stinckwich,12,21.0
+143800486,Wenxi Liu,25,21.0
+1402792211,Clément Moulin-Frier,17,21.0
+1969727,L. Bridgwater,8,21.0
+39219753,P. Ayres,14,21.0
+2391480,Payam Zahadat,16,21.0
+1934741,Stig Anton Nielsen,6,21.0
+51907108,A. Millane,13,21.0
+1735570,Clemens Eppner,25,21.0
+2645384,K. Kavukcuoglu,76,21.0
+73325428,Beau B. Domingue,1,21.0
+9928241,Gilad Francis,7,21.0
+51290127,B. Morrell,15,21.0
+10104623,Carlos Florensa,9,21.0
+2177811,Dimitris Nathanael,17,21.0
+1389092467,Charlie Kendrick,1,21.0
+1714459,F. Michaud,45,21.0
+1781040,M. T. Mason,48,21.0
+10712701,Felix von Drigalski,10,21.0
+29975479,Xingxing Zuo,20,21.0
+2178889,Toki Migimatsu,11,21.0
+2081613,Amanda Prorok,30,21.0
+1926578,Joon-Young Lee,32,21.0
+2823628,Mohamed K. Helwa,13,21.0
+2070537209,Ayush Pandey,6,21.0
+2096792,Charles W. Fox,12,21.0
+2043472,Michael Lanighan,6,21.0
+22072745,A. Dietrich,12,21.0
+2113338095,Jingxing Qian,6,21.0
+51499655,Johannes Ruenz,5,21.0
+153418482,Andrew Watson,1,21.0
+1471741300,Jingyuan Wu,4,21.0
+2086032052,Joseph S. Altemus,1,21.0
+100586326,R. Agishev,7,21.0
+145381909,C. Remy,26,21.0
+2148342,S. Coşar,12,21.0
+30184972,Julian Nubert,13,21.0
+2368860,Valsamis Ntouskos,10,21.0
+145513773,R. Askew,7,21.0
+34767530,Marta Sanzari,7,21.0
+1708626,L. Wolf,39,21.0
+88726258,Karl Schmeckpeper,14,21.0
+3106771,Andreas C. Damianou,30,21.0
+80454478,Stephen Hart,14,21.0
+41200368,Fred W. Rauskolb,1,21.0
+39472879,K. Berger,13,21.0
+1725963,H. Onda,13,21.0
+47670244,F. Klose,9,21.0
+1775396,C. Lipski,11,21.0
+39813007,JunYoung Gwak,15,21.0
+1686739,M. Magnor,50,21.0
+2654264,K. Cornelsen,1,21.0
+3201834,J. Effertz,9,21.0
+48256398,T. Form,7,21.0
+14177725,F. Graefe,2,21.0
+34805486,S. Ohl,3,21.0
+1712850,Tim Gülke,2,21.0
+2060882969,Walter Schumacher,2,21.0
+40534653,J. Wille,8,21.0
+144459383,P. Hecker,11,21.0
+2583145,T. Nothdurft,5,21.0
+2911942,C. Basarke,2,21.0
+144786035,M. Doering,10,21.0
+3192897,K. Homeier,6,21.0
+7250605,Andrea F. Daniele,9,21.0
+39329994,Seth Gee,4,21.0
+50034916,J. Morgenroth,9,21.0
+145831081,K. Vijay,2,21.0
+144023706,Benoît Girard,24,21.0
+78708388,Varun Tolani,5,21.0
+21725690,F. Camara,11,21.0
+2158860,Jessica B. Hamrick,25,21.0
+2118484076,Chang Liu,16,21.0
+2397672,Xavier Merlhiot,5,21.0
+1799860,T. Griffiths,97,21.0
+9948572,R. Schirrmeister,17,21.0
+145928182,T. Ball,41,21.0
+40430140,Wei Zhang,25,21.0
+14718832,Markku Suomalainen,10,21.0
+48954275,Danyal M. Fer,12,21.0
+145056568,Adithyavairavan Murali,17,21.0
+144814747,R. Mahony,57,21.0
+143988468,Chanoh Park,12,21.0
+2108328036,Jason Lee,2,21.0
+37485224,Mark Paterson,4,21.0
+3600289,J. Dufek,33,21.0
+2116774158,Jairo Sanchez,2,21.0
+144632458,P. Beeson,13,21.0
+1504520660,Chuanyu Yang,9,21.0
+7584230,D. Hofstadler,13,21.0
+2532663,Dylan A. Shell,23,21.0
+37435569,Chiho Choi,22,21.0
+2709822,R. Capobianco,13,21.0
+35373609,Inka Brijacak,5,21.0
+144683767,A. Faisal,25,21.0
+1389853689,Matthew O'Kelly,13,21.0
+144956443,F. Xia,25,21.0
+152373679,M. M. Marinho,13,21.0
+152362557,Anqi Li,14,21.0
+2109754030,Jessie X. Yang,8,21.0
+2538502,Sahba Aghajani Pedram,9,21.0
+46181163,J. Kew,8,21.0
+34193202,Kshitij Tiwari,8,21.0
+46276037,Jun Yu Li,123,21.0
+1737580,M. Konyo,24,21.0
+2592382,Raphael Memmesheimer,12,21.0
+40644429,Emily Hannigan,3,21.0
+144756941,A. Elfes,28,21.0
+34133209,Dongpu Cao,76,21.0
+51320395,Laura Petrich,7,21.0
+1716539,S. Chalup,22,21.0
+2664303,S. Yahyanejad,13,21.0
+47679685,Aamir Ahmad,17,21.0
+2884542,Jacopo Panerati,15,21.0
+1687248,H. Zha,49,21.0
+51036274,Rodrigo Izquierdo Pisón,2,21.0
+38825120,A. Banerjee,22,21.0
+1389760740,David Watkins-Valls,5,21.0
+79875630,Viktor Makoviychuk,16,21.0
+2489003,Michal Cáp,14,21.0
+144850774,Pietro Pierpaoli,10,21.0
+2059147422,Jackie Kay,9,21.0
+2036664730,Daniele Cattaneo,14,21.0
+3434377,Omar Harib,7,21.0
+144461639,Alejandro Ribeiro,64,21.0
+2158506169,Wei Wang,5,21.0
+46969672,Cassie Meeker,6,21.0
+36287919,M. Frigerio,21,21.0
+2770884,Guillaume Sartoretti,19,21.0
+2057181585,David Barker,5,20.0
+153494562,Weber Liu,4,20.0
+2049082316,Ian H. Taylor,5,20.0
+2545660,Oleg O. Sushkov,10,20.0
+145156173,B. Ivanovic,30,20.0
+40119481,Jeffrey Hawke,9,20.0
+1687569,R. Carli,35,20.0
+1804786,J. P. Carbajal,17,20.0
+145857818,Biao Jia,6,20.0
+145775871,João Silvério,15,20.0
+11246861,Linhai Xie,10,20.0
+39983312,Druck Green,1,20.0
+2284321,Grady Williams,13,20.0
+2202688286,H. Chang,32,20.0
+1735799,X. Défago,29,20.0
+2111323,S. Briot,27,20.0
+40572730,B. Hein,17,20.0
+47936089,Andrew Hundt,10,20.0
+1598468595,Michael J. Sorocky,3,20.0
+3056568,S. Ahmadzadeh,14,20.0
+14597560,S. Sefati,14,20.0
+1735947,Sourav Garg,23,20.0
+33901780,C. Grimm,24,20.0
+50271975,P. Nair,3,20.0
+102221613,A. Kolotov,4,20.0
+2974150,Bruno Vilhena Adorno,19,20.0
+145525680,Ramviyas Parasuraman,19,20.0
+2162768,F. Shkurti,14,20.0
+34638987,Chenglong Fu,27,20.0
+34906504,J. Pajarinen,19,20.0
+2740413,Kartic Subr,20,20.0
+1742518,Jun-Ho Oh,34,20.0
+2503659,Jimmy Ba,46,20.0
+48817959,Khashayar Asadi,11,20.0
+1798067,C. Weber,29,20.0
+145890908,V. Ortenzi,16,20.0
+152358983,Maegan Tucker,11,20.0
+26339128,Quinlan Sykora,6,20.0
+2135949193,Yizhou Huang,4,20.0
+2099297,R. Ghabcheloo,21,20.0
+35499972,Aurick Zhou,11,20.0
+9214782,Trisha Mittal,14,20.0
+1699784,M. Mitsuishi,40,20.0
+144040368,Kris Kitani,46,20.0
+2316737,Feifei Qian,11,20.0
+2096996781,Eudald Romo,1,20.0
+32691087,R. Rezin,5,20.0
+1397904824,Dylan Hadfield-Menell,31,20.0
+144630353,K. Danilov,3,20.0
+1770833,J. Delmerico,18,20.0
+27583406,I. Morona,1,20.0
+8038419,A. Ijspeert,73,20.0
+2216377,Kaichun Mo,22,20.0
+41170833,Zhiqiang Tian,18,20.0
+3587688,Jason J. Corso,44,20.0
+97522088,Ye Zhao,19,20.0
+47627411,C. Schlegel,22,20.0
+2020523,Damien Petit,11,20.0
+1745029,M. V. D. Panne,56,20.0
+2149607,Kasra Khosoussi,15,20.0
+66588396,Dhaivat Dholakiya,3,20.0
+65983176,Shounak Bhattacharya,5,20.0
+1714415,A. Koubâa,57,20.0
+3173989,David Puljiz,8,20.0
+37991449,Kris M. Kitani,45,20.0
+1735658,D. Tilbury,48,20.0
+40577385,Maxime Bouton,11,20.0
+3152204,F. Grimminger,17,20.0
+144332507,Erdal Kayacan,41,20.0
+48064785,Zhiyong Sun,27,20.0
+1726889,K. Czarnecki,72,20.0
+35778675,Dominik Schindler,5,20.0
+2750689,Rudolph Triebel,38,20.0
+153570946,M. Dorigo,116,20.0
+34184385,Songhwai Oh,34,20.0
+1758275,Hongkai Dai,21,20.0
+1701475,B. Krishnamachari,80,20.0
+2601786,Shiqi Zhang,37,20.0
+1727853,John K. Tsotsos,55,20.0
+2115303776,Michelle A. Lee,9,20.0
+38994607,Manfred Diaz,4,20.0
+7491037,Fabrizio Schiano,19,20.0
+46972349,Yeping Hu,13,20.0
+1490773282,Huan Yin,18,20.0
+7764753,D. Martini,16,20.0
+2725987,Kelsey Saulnier,7,20.0
+143689317,Jing Dong,15,20.0
+1723895,Xenophon Zabulis,31,20.0
+16823219,Ben Talbot,11,20.0
+2498260,Giulia Pasquale,12,20.0
+1664805530,Wei Jing,10,20.0
+2150018139,Jeffrey M. Weiss,18,20.0
+2071796238,Víctor Mayoral,4,20.0
+2155580,A. Pradhan,35,20.0
+3086456,S. Caccamo,9,20.0
+2109730714,Alejandro Hernández,4,20.0
+4659428,Lifeng Zhou,13,20.0
+2067771354,Peng Hu,4,19.0
+1401318419,D. Navarro-Alarcón,22,19.0
+1682342,Zhe Zhang,74,19.0
+40313213,A. Prabhakar,7,19.0
+2323330850,Raushan Kumar,2,19.0
+9370721,V. Guizilini,25,19.0
+1740315,S. Kambhampati,57,19.0
+145008196,A. Bhise,4,19.0
+9368435,Y. Sarkisov,8,19.0
+31474558,S. Agarwal,3,19.0
+2124216699,Daniel D. Lee,11,19.0
+102853656,Rhys Newbury,11,19.0
+35012431,A. Bhushan,7,19.0
+2775531,K. Walas,18,19.0
+1709999,K. Takeda,50,19.0
+1856242,Alexander Carballo,17,19.0
+40276020,Yoonchang Sung,11,19.0
+1443358534,Winson Han,12,19.0
+38571397,Vraj Parikh,1,19.0
+152357062,Donghao Xu,8,19.0
+1709510,T. Padır,22,19.0
+1715858,Jivko Sinapov,28,19.0
+35185778,Ankit Lohani,2,19.0
+29505409,B. Belousov,13,19.0
+38531701,Saurav Sahay,17,19.0
+46808264,Pin Wang,14,19.0
+1751652,V. Patoglu,27,19.0
+1785009,Rahul Mangharam,39,19.0
+2173160556,Yoshihiko Nakamura,60,19.0
+9099731,Quanquan Shao,7,19.0
+3386570,Eric Kolve,11,19.0
+38990427,Aditya Mandalika,7,19.0
+2059203883,Kevin Stone,6,19.0
+1780468,Anirudha Majumdar,26,19.0
+8813907,Junhyeok Ahn,7,19.0
+3422558,M. Turchetta,15,19.0
+1387449174,M. Potop-Butucaru,32,19.0
+2860822,M. Eich,15,19.0
+2777690,Basaran Bahadir Kocer,13,19.0

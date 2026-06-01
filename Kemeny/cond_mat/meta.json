@@ -1,0 +1,15 @@
+{
+  "dataset": "cond_mat",
+  "hypergraph_file": "../../cond_mat/cond_mat_hypergraph.json",
+  "num_nodes": 2084,
+  "num_hyperedges": 779,
+  "gamma_min": 0.02,
+  "gamma_max": 0.95,
+  "num_gamma": 40,
+  "nsamples": 25,
+  "cg_rtol": 1e-05,
+  "cg_maxiter": 800,
+  "seed": 0,
+  "timestamp": 1769492998.6914005,
+  "total_computation_time_sec": 0.3951842784881592
+}

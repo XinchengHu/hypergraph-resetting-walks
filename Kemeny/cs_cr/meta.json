@@ -1,0 +1,14 @@
+{
+  "dataset": "cs.CR",
+  "hypergraph_file": "../../cs_cr/cs_cr_hypergraph.json",
+  "num_nodes": 15777,
+  "num_hyperedges": 7306,
+  "gamma_min": 0.02,
+  "gamma_max": 0.95,
+  "num_gamma": 40,
+  "nsamples": 25,
+  "cg_rtol": 1e-05,
+  "cg_maxiter": 800,
+  "seed": 0,
+  "timestamp": 1769592033.2848568
+}

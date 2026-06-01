@@ -1,0 +1,15 @@
+{
+  "dataset": "nlin",
+  "hypergraph_file": "../../nlin/nlin_hypergraph.json",
+  "num_nodes": 9290,
+  "num_hyperedges": 5582,
+  "gamma_min": 0.02,
+  "gamma_max": 0.95,
+  "num_gamma": 40,
+  "nsamples": 25,
+  "cg_rtol": 1e-05,
+  "cg_maxiter": 800,
+  "seed": 0,
+  "timestamp": 1769492909.9659195,
+  "total_computation_time_sec": 3.387831211090088
+}

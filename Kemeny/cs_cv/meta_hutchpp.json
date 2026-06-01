@@ -1,0 +1,15 @@
+{
+  "dataset": "cs.CV",
+  "method": "Hutch++",
+  "hypergraph_file": "../../cs_cv/cs_cv_hypergraph.json",
+  "num_nodes": 17380,
+  "gamma_min": 0.02,
+  "gamma_max": 0.95,
+  "num_gamma": 40,
+  "nsamples": 12,
+  "cg_rtol": 1e-05,
+  "cg_maxiter": 800,
+  "seed": 0,
+  "timestamp": 1769437431.1781878,
+  "total_computation_time_sec": 3.32948899269104
+}

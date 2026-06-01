@@ -1,0 +1,3 @@
+plot_kemeny_curve.py 是常规计算kemeny常数的程序，后续计算J需要用到该文件产生的结果。
+cal_time_old.py 比 plot_kemeny_curve.py 多了输出计算40次kemeny常数所需时间，其余功能均相同。
+cal_time_new.py 使用Hutch++计算kemeny常数，同样输出计算40次kemeny常数所需时间，理论上应该更快

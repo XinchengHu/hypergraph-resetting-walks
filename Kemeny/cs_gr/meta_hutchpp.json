@@ -1,0 +1,15 @@
+{
+  "dataset": "cs.GR",
+  "method": "Hutch++",
+  "hypergraph_file": "../../cs_gr/cs_gr_hypergraph.json",
+  "num_nodes": 22722,
+  "gamma_min": 0.02,
+  "gamma_max": 0.95,
+  "num_gamma": 40,
+  "nsamples": 12,
+  "cg_rtol": 1e-05,
+  "cg_maxiter": 800,
+  "seed": 0,
+  "timestamp": 1769437903.7129683,
+  "total_computation_time_sec": 3.34783935546875
+}
