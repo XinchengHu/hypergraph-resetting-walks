@@ -12,8 +12,9 @@ import time
 # ============================
 # 配置区
 # ============================
-HYPERGRAPH_FILE = "../../cs_db/cs_db_hypergraph.json"   # 超图文件
-DATASET_TAG = "cs.DB"                                  # legend 内标注
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+HYPERGRAPH_FILE = os.path.normpath(os.path.join(BASE_DIR, "../../cs_gr/cs_gr_hypergraph.json"))
+DATASET_TAG = "cs.GR"                                  # legend 内标注
 
 GAMMAS = np.linspace(0.02, 0.95, 40)                   # gamma 扫描区间
 NSAMPLES = 25                                          # Hutchinson 样本数
@@ -21,7 +22,7 @@ CG_RTL = 1e-5                                          # SciPy 新版用 rtol/at
 CG_MAXITER = 800
 
 SAVE_BASENAME = "K_gamma_curve"                        # 会保存 .png 与 .pdf
-OUT_DIR = "."                                          # 输出目录
+OUT_DIR = BASE_DIR                                     # 输出到脚本所在目录
 SEED = 0                                               # 固定随机种子保证可复现
 
 

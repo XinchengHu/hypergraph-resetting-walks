@@ -1,8 +1,8 @@
 {
-  "dataset": "cs.DB",
-  "hypergraph_file": "../../cs_db/cs_db_hypergraph.json",
-  "num_nodes": 16313,
-  "num_hyperedges": 5598,
+  "dataset": "cs.GR",
+  "hypergraph_file": "D:\\homework_实习\\资料\\My Paper\\1Paper\\文章部分\\ICML\\Experiment\\cs_gr\\cs_gr_hypergraph.json",
+  "num_nodes": 22722,
+  "num_hyperedges": 7603,
   "gamma_min": 0.02,
   "gamma_max": 0.95,
   "num_gamma": 40,
@@ -10,6 +10,5 @@
   "cg_rtol": 1e-05,
   "cg_maxiter": 800,
   "seed": 0,
-  "timestamp": 1769437927.0305803,
-  "total_computation_time_sec": 4.984235763549805
+  "timestamp": 1796906740.2651613
 }

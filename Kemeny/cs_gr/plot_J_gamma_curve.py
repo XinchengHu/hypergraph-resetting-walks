@@ -1,7 +1,7 @@
 import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib import rcParams
-import os
+from pathlib import Path
 import json
 
 # ============================
@@ -44,10 +44,12 @@ def setup_paper_style():
 # ============================
 # 配置区
 # ============================
-K_FILE = "K_values.npy"
-GAMMAS_FILE = "gammas.npy"
-N_FILE = "num_nodes.npy"
-META_FILE = "meta.json"
+BASE_DIR = Path(__file__).resolve().parent
+dataset_tag = "cs.GR"  # 期望的数据集；元信息不一致时停止，避免误标
+K_FILE = BASE_DIR / "K_values.npy"
+GAMMAS_FILE = BASE_DIR / "gammas.npy"
+N_FILE = BASE_DIR / "num_nodes.npy"
+META_FILE = BASE_DIR / "meta.json"
 
 SAVE_BASENAME = "J_gamma_curve"
 
@@ -59,18 +61,27 @@ ALPHA = 1.0        # 无量纲权重参数
 # ============================
 # Step 1. 读取数据
 # ============================
+with META_FILE.open("r", encoding="utf-8") as f:
+    meta = json.load(f)
+if meta.get("dataset") != dataset_tag:
+    raise ValueError(
+        f"Expected dataset {dataset_tag}, but {META_FILE} contains "
+        f"{meta.get('dataset')!r}. Run plot_kemeny_curve.py to regenerate the data."
+    )
+
 gammas = np.load(GAMMAS_FILE)
 Ks = np.load(K_FILE)
 n = int(np.load(N_FILE)[0])
-
-dataset_tag = "cs.GR"
-if os.path.exists(META_FILE):
-    try:
-        with open(META_FILE, "r", encoding="utf-8") as f:
-            meta = json.load(f)
-        dataset_tag = meta.get("dataset", dataset_tag)
-    except Exception:
-        pass
+if n <= 0 or meta.get("num_nodes") != n:
+    raise ValueError(
+        "num_nodes.npy does not match meta.json. "
+        "Run plot_kemeny_curve.py to regenerate the data."
+    )
+if gammas.ndim != 1 or Ks.shape != gammas.shape or len(gammas) != meta.get("num_gamma"):
+    raise ValueError(
+        "gammas.npy and K_values.npy do not match meta.json. "
+        "Run plot_kemeny_curve.py to regenerate the data."
+    )
 
 print(f"Loaded n = {n}, dataset = {dataset_tag}")
 
@@ -167,8 +178,8 @@ ax.margins(x=0.02)
 ax.tick_params(pad=6)
 
 # ---- 保存 ----
-png_path = f"{SAVE_BASENAME}.png"
-pdf_path = f"{SAVE_BASENAME}.pdf"
+png_path = BASE_DIR / f"{SAVE_BASENAME}.png"
+pdf_path = BASE_DIR / f"{SAVE_BASENAME}.pdf"
 plt.savefig(png_path)
 plt.savefig(pdf_path)
 plt.show()
